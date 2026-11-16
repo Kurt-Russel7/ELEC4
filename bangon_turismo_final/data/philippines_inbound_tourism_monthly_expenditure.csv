@@ -1,0 +1,2185 @@
+Year,Month,Date,Tourism_Product_Category,Inbound_Expenditure_Millions_PHP
+2000,January,2000-01-01,Accommodation services for visitors,8574.5
+2000,February,2000-02-01,Accommodation services for visitors,8231.72
+2000,March,2000-03-01,Accommodation services for visitors,10860.14
+2000,April,2000-04-01,Accommodation services for visitors,10920.72
+2000,May,2000-05-01,Accommodation services for visitors,7999.49
+2000,June,2000-06-01,Accommodation services for visitors,8164.89
+2000,July,2000-07-01,Accommodation services for visitors,6397.06
+2000,August,2000-08-01,Accommodation services for visitors,6312.16
+2000,September,2000-09-01,Accommodation services for visitors,6369.4
+2000,October,2000-10-01,Accommodation services for visitors,8279.38
+2000,November,2000-11-01,Accommodation services for visitors,8720.98
+2000,December,2000-12-01,Accommodation services for visitors,11738.36
+2001,January,2001-01-01,Accommodation services for visitors,11750.73
+2001,February,2001-02-01,Accommodation services for visitors,12124.09
+2001,March,2001-03-01,Accommodation services for visitors,14864.97
+2001,April,2001-04-01,Accommodation services for visitors,14281.47
+2001,May,2001-05-01,Accommodation services for visitors,11857.23
+2001,June,2001-06-01,Accommodation services for visitors,11390.14
+2001,July,2001-07-01,Accommodation services for visitors,9027.42
+2001,August,2001-08-01,Accommodation services for visitors,8782.45
+2001,September,2001-09-01,Accommodation services for visitors,8746.84
+2001,October,2001-10-01,Accommodation services for visitors,11487.93
+2001,November,2001-11-01,Accommodation services for visitors,12157.62
+2001,December,2001-12-01,Accommodation services for visitors,15758.73
+2002,January,2002-01-01,Accommodation services for visitors,15105.26
+2002,February,2002-02-01,Accommodation services for visitors,15140.23
+2002,March,2002-03-01,Accommodation services for visitors,19432.8
+2002,April,2002-04-01,Accommodation services for visitors,19337.05
+2002,May,2002-05-01,Accommodation services for visitors,15491.35
+2002,June,2002-06-01,Accommodation services for visitors,15499.66
+2002,July,2002-07-01,Accommodation services for visitors,12213.77
+2002,August,2002-08-01,Accommodation services for visitors,11336.49
+2002,September,2002-09-01,Accommodation services for visitors,11300.05
+2002,October,2002-10-01,Accommodation services for visitors,14928.32
+2002,November,2002-11-01,Accommodation services for visitors,15584.65
+2002,December,2002-12-01,Accommodation services for visitors,21357.2
+2003,January,2003-01-01,Accommodation services for visitors,18865.73
+2003,February,2003-02-01,Accommodation services for visitors,18453.31
+2003,March,2003-03-01,Accommodation services for visitors,23077.77
+2003,April,2003-04-01,Accommodation services for visitors,24124.91
+2003,May,2003-05-01,Accommodation services for visitors,19352.55
+2003,June,2003-06-01,Accommodation services for visitors,19238.91
+2003,July,2003-07-01,Accommodation services for visitors,13914.37
+2003,August,2003-08-01,Accommodation services for visitors,14296.72
+2003,September,2003-09-01,Accommodation services for visitors,14247.54
+2003,October,2003-10-01,Accommodation services for visitors,19054.64
+2003,November,2003-11-01,Accommodation services for visitors,19425.34
+2003,December,2003-12-01,Accommodation services for visitors,25727.53
+2004,January,2004-01-01,Accommodation services for visitors,23145.05
+2004,February,2004-02-01,Accommodation services for visitors,22729.05
+2004,March,2004-03-01,Accommodation services for visitors,28599.75
+2004,April,2004-04-01,Accommodation services for visitors,28890.81
+2004,May,2004-05-01,Accommodation services for visitors,21691.48
+2004,June,2004-06-01,Accommodation services for visitors,22465.53
+2004,July,2004-07-01,Accommodation services for visitors,16772.23
+2004,August,2004-08-01,Accommodation services for visitors,16686.23
+2004,September,2004-09-01,Accommodation services for visitors,16871.87
+2004,October,2004-10-01,Accommodation services for visitors,23700.35
+2004,November,2004-11-01,Accommodation services for visitors,22093.87
+2004,December,2004-12-01,Accommodation services for visitors,31511.65
+2005,January,2005-01-01,Accommodation services for visitors,25221.43
+2005,February,2005-02-01,Accommodation services for visitors,26295.6
+2005,March,2005-03-01,Accommodation services for visitors,33365.19
+2005,April,2005-04-01,Accommodation services for visitors,33787.01
+2005,May,2005-05-01,Accommodation services for visitors,27129.22
+2005,June,2005-06-01,Accommodation services for visitors,27194.66
+2005,July,2005-07-01,Accommodation services for visitors,19713.43
+2005,August,2005-08-01,Accommodation services for visitors,19645.52
+2005,September,2005-09-01,Accommodation services for visitors,20434.62
+2005,October,2005-10-01,Accommodation services for visitors,26410.01
+2005,November,2005-11-01,Accommodation services for visitors,25545.9
+2005,December,2005-12-01,Accommodation services for visitors,34640.15
+2006,January,2006-01-01,Accommodation services for visitors,28976.65
+2006,February,2006-02-01,Accommodation services for visitors,30243.05
+2006,March,2006-03-01,Accommodation services for visitors,37407.41
+2006,April,2006-04-01,Accommodation services for visitors,38019.84
+2006,May,2006-05-01,Accommodation services for visitors,29416.66
+2006,June,2006-06-01,Accommodation services for visitors,29940.33
+2006,July,2006-07-01,Accommodation services for visitors,22768.39
+2006,August,2006-08-01,Accommodation services for visitors,22141.55
+2006,September,2006-09-01,Accommodation services for visitors,22655.21
+2006,October,2006-10-01,Accommodation services for visitors,29206.87
+2006,November,2006-11-01,Accommodation services for visitors,29474.05
+2006,December,2006-12-01,Accommodation services for visitors,39767.42
+2007,January,2007-01-01,Accommodation services for visitors,32350.74
+2007,February,2007-02-01,Accommodation services for visitors,34044.72
+2007,March,2007-03-01,Accommodation services for visitors,41352.5
+2007,April,2007-04-01,Accommodation services for visitors,41958.86
+2007,May,2007-05-01,Accommodation services for visitors,34038.45
+2007,June,2007-06-01,Accommodation services for visitors,34004.01
+2007,July,2007-07-01,Accommodation services for visitors,25668.24
+2007,August,2007-08-01,Accommodation services for visitors,25091.53
+2007,September,2007-09-01,Accommodation services for visitors,24846.3
+2007,October,2007-10-01,Accommodation services for visitors,33474.27
+2007,November,2007-11-01,Accommodation services for visitors,31855.98
+2007,December,2007-12-01,Accommodation services for visitors,43332.03
+2008,January,2008-01-01,Accommodation services for visitors,35862.35
+2008,February,2008-02-01,Accommodation services for visitors,36226.96
+2008,March,2008-03-01,Accommodation services for visitors,47240.1
+2008,April,2008-04-01,Accommodation services for visitors,45412.22
+2008,May,2008-05-01,Accommodation services for visitors,36920.54
+2008,June,2008-06-01,Accommodation services for visitors,38799.76
+2008,July,2008-07-01,Accommodation services for visitors,27708.8
+2008,August,2008-08-01,Accommodation services for visitors,28627.85
+2008,September,2008-09-01,Accommodation services for visitors,27223.69
+2008,October,2008-10-01,Accommodation services for visitors,37114.05
+2008,November,2008-11-01,Accommodation services for visitors,36279.87
+2008,December,2008-12-01,Accommodation services for visitors,49901.91
+2009,January,2009-01-01,Accommodation services for visitors,41832.87
+2009,February,2009-02-01,Accommodation services for visitors,38689.76
+2009,March,2009-03-01,Accommodation services for visitors,51670.02
+2009,April,2009-04-01,Accommodation services for visitors,51369.05
+2009,May,2009-05-01,Accommodation services for visitors,40076.91
+2009,June,2009-06-01,Accommodation services for visitors,39034.06
+2009,July,2009-07-01,Accommodation services for visitors,30669.39
+2009,August,2009-08-01,Accommodation services for visitors,30117.04
+2009,September,2009-09-01,Accommodation services for visitors,30816.79
+2009,October,2009-10-01,Accommodation services for visitors,40830.97
+2009,November,2009-11-01,Accommodation services for visitors,42765.0
+2009,December,2009-12-01,Accommodation services for visitors,54690.15
+2010,January,2010-01-01,Accommodation services for visitors,42868.41
+2010,February,2010-02-01,Accommodation services for visitors,44464.24
+2010,March,2010-03-01,Accommodation services for visitors,55647.83
+2010,April,2010-04-01,Accommodation services for visitors,57537.17
+2010,May,2010-05-01,Accommodation services for visitors,45334.4
+2010,June,2010-06-01,Accommodation services for visitors,44699.87
+2010,July,2010-07-01,Accommodation services for visitors,34625.91
+2010,August,2010-08-01,Accommodation services for visitors,31986.85
+2010,September,2010-09-01,Accommodation services for visitors,32533.17
+2010,October,2010-10-01,Accommodation services for visitors,42997.0
+2010,November,2010-11-01,Accommodation services for visitors,43709.18
+2010,December,2010-12-01,Accommodation services for visitors,57239.73
+2011,January,2011-01-01,Accommodation services for visitors,48506.48
+2011,February,2011-02-01,Accommodation services for visitors,47282.17
+2011,March,2011-03-01,Accommodation services for visitors,56874.01
+2011,April,2011-04-01,Accommodation services for visitors,57686.58
+2011,May,2011-05-01,Accommodation services for visitors,48047.19
+2011,June,2011-06-01,Accommodation services for visitors,48796.33
+2011,July,2011-07-01,Accommodation services for visitors,37838.1
+2011,August,2011-08-01,Accommodation services for visitors,38820.34
+2011,September,2011-09-01,Accommodation services for visitors,36143.45
+2011,October,2011-10-01,Accommodation services for visitors,46186.45
+2011,November,2011-11-01,Accommodation services for visitors,44554.97
+2011,December,2011-12-01,Accommodation services for visitors,64775.41
+2012,January,2012-01-01,Accommodation services for visitors,49980.02
+2012,February,2012-02-01,Accommodation services for visitors,50591.06
+2012,March,2012-03-01,Accommodation services for visitors,62860.87
+2012,April,2012-04-01,Accommodation services for visitors,63766.29
+2012,May,2012-05-01,Accommodation services for visitors,52867.7
+2012,June,2012-06-01,Accommodation services for visitors,51470.78
+2012,July,2012-07-01,Accommodation services for visitors,38239.21
+2012,August,2012-08-01,Accommodation services for visitors,37228.3
+2012,September,2012-09-01,Accommodation services for visitors,36491.72
+2012,October,2012-10-01,Accommodation services for visitors,50482.01
+2012,November,2012-11-01,Accommodation services for visitors,51146.76
+2012,December,2012-12-01,Accommodation services for visitors,72827.79
+2013,January,2013-01-01,Accommodation services for visitors,55956.93
+2013,February,2013-02-01,Accommodation services for visitors,57382.4
+2013,March,2013-03-01,Accommodation services for visitors,68630.22
+2013,April,2013-04-01,Accommodation services for visitors,67197.07
+2013,May,2013-05-01,Accommodation services for visitors,54125.25
+2013,June,2013-06-01,Accommodation services for visitors,54526.39
+2013,July,2013-07-01,Accommodation services for visitors,44473.69
+2013,August,2013-08-01,Accommodation services for visitors,40774.19
+2013,September,2013-09-01,Accommodation services for visitors,42855.89
+2013,October,2013-10-01,Accommodation services for visitors,54229.24
+2013,November,2013-11-01,Accommodation services for visitors,57296.84
+2013,December,2013-12-01,Accommodation services for visitors,76116.77
+2014,January,2014-01-01,Accommodation services for visitors,58774.94
+2014,February,2014-02-01,Accommodation services for visitors,58980.23
+2014,March,2014-03-01,Accommodation services for visitors,72365.54
+2014,April,2014-04-01,Accommodation services for visitors,74803.36
+2014,May,2014-05-01,Accommodation services for visitors,58246.4
+2014,June,2014-06-01,Accommodation services for visitors,56881.19
+2014,July,2014-07-01,Accommodation services for visitors,42591.36
+2014,August,2014-08-01,Accommodation services for visitors,44518.64
+2014,September,2014-09-01,Accommodation services for visitors,46387.44
+2014,October,2014-10-01,Accommodation services for visitors,59335.88
+2014,November,2014-11-01,Accommodation services for visitors,58842.26
+2014,December,2014-12-01,Accommodation services for visitors,80404.38
+2015,January,2015-01-01,Accommodation services for visitors,63276.98
+2015,February,2015-02-01,Accommodation services for visitors,61292.01
+2015,March,2015-03-01,Accommodation services for visitors,75175.75
+2015,April,2015-04-01,Accommodation services for visitors,78640.2
+2015,May,2015-05-01,Accommodation services for visitors,61674.48
+2015,June,2015-06-01,Accommodation services for visitors,63696.68
+2015,July,2015-07-01,Accommodation services for visitors,45919.48
+2015,August,2015-08-01,Accommodation services for visitors,43990.86
+2015,September,2015-09-01,Accommodation services for visitors,43793.99
+2015,October,2015-10-01,Accommodation services for visitors,63907.07
+2015,November,2015-11-01,Accommodation services for visitors,64039.94
+2015,December,2015-12-01,Accommodation services for visitors,81760.49
+2016,January,2016-01-01,Accommodation services for visitors,64814.82
+2016,February,2016-02-01,Accommodation services for visitors,68443.32
+2016,March,2016-03-01,Accommodation services for visitors,79238.69
+2016,April,2016-04-01,Accommodation services for visitors,79760.74
+2016,May,2016-05-01,Accommodation services for visitors,66834.03
+2016,June,2016-06-01,Accommodation services for visitors,64792.36
+2016,July,2016-07-01,Accommodation services for visitors,49168.87
+2016,August,2016-08-01,Accommodation services for visitors,48935.3
+2016,September,2016-09-01,Accommodation services for visitors,49674.45
+2016,October,2016-10-01,Accommodation services for visitors,68337.17
+2016,November,2016-11-01,Accommodation services for visitors,65746.76
+2016,December,2016-12-01,Accommodation services for visitors,90227.57
+2017,January,2017-01-01,Accommodation services for visitors,66912.68
+2017,February,2017-02-01,Accommodation services for visitors,71193.66
+2017,March,2017-03-01,Accommodation services for visitors,86867.81
+2017,April,2017-04-01,Accommodation services for visitors,85863.63
+2017,May,2017-05-01,Accommodation services for visitors,69419.55
+2017,June,2017-06-01,Accommodation services for visitors,70583.2
+2017,July,2017-07-01,Accommodation services for visitors,54942.69
+2017,August,2017-08-01,Accommodation services for visitors,51345.6
+2017,September,2017-09-01,Accommodation services for visitors,53522.54
+2017,October,2017-10-01,Accommodation services for visitors,70262.26
+2017,November,2017-11-01,Accommodation services for visitors,70596.99
+2017,December,2017-12-01,Accommodation services for visitors,99147.65
+2018,January,2018-01-01,Accommodation services for visitors,72570.22
+2018,February,2018-02-01,Accommodation services for visitors,74282.7
+2018,March,2018-03-01,Accommodation services for visitors,88857.84
+2018,April,2018-04-01,Accommodation services for visitors,87407.79
+2018,May,2018-05-01,Accommodation services for visitors,70937.68
+2018,June,2018-06-01,Accommodation services for visitors,71936.86
+2018,July,2018-07-01,Accommodation services for visitors,53846.71
+2018,August,2018-08-01,Accommodation services for visitors,51820.48
+2018,September,2018-09-01,Accommodation services for visitors,53708.38
+2018,October,2018-10-01,Accommodation services for visitors,71906.28
+2018,November,2018-11-01,Accommodation services for visitors,76811.04
+2018,December,2018-12-01,Accommodation services for visitors,101841.94
+2019,January,2019-01-01,Accommodation services for visitors,75604.71
+2019,February,2019-02-01,Accommodation services for visitors,76921.88
+2019,March,2019-03-01,Accommodation services for visitors,92730.43
+2019,April,2019-04-01,Accommodation services for visitors,95269.78
+2019,May,2019-05-01,Accommodation services for visitors,78325.47
+2019,June,2019-06-01,Accommodation services for visitors,80397.73
+2019,July,2019-07-01,Accommodation services for visitors,56920.29
+2019,August,2019-08-01,Accommodation services for visitors,57051.12
+2019,September,2019-09-01,Accommodation services for visitors,54444.4
+2019,October,2019-10-01,Accommodation services for visitors,77212.19
+2019,November,2019-11-01,Accommodation services for visitors,75117.82
+2019,December,2019-12-01,Accommodation services for visitors,103083.9
+2020,January,2020-01-01,Accommodation services for visitors,80385.22
+2020,February,2020-02-01,Accommodation services for visitors,82323.49
+2020,March,2020-03-01,Accommodation services for visitors,13964.92
+2020,April,2020-04-01,Accommodation services for visitors,14093.48
+2020,May,2020-05-01,Accommodation services for visitors,12547.21
+2020,June,2020-06-01,Accommodation services for visitors,11338.34
+2020,July,2020-07-01,Accommodation services for visitors,8554.34
+2020,August,2020-08-01,Accommodation services for visitors,9332.83
+2020,September,2020-09-01,Accommodation services for visitors,9616.28
+2020,October,2020-10-01,Accommodation services for visitors,11379.33
+2020,November,2020-11-01,Accommodation services for visitors,11663.56
+2020,December,2020-12-01,Accommodation services for visitors,16084.84
+2021,January,2021-01-01,Accommodation services for visitors,5234.72
+2021,February,2021-02-01,Accommodation services for visitors,4829.29
+2021,March,2021-03-01,Accommodation services for visitors,6175.01
+2021,April,2021-04-01,Accommodation services for visitors,6365.85
+2021,May,2021-05-01,Accommodation services for visitors,5041.54
+2021,June,2021-06-01,Accommodation services for visitors,4920.47
+2021,July,2021-07-01,Accommodation services for visitors,3717.48
+2021,August,2021-08-01,Accommodation services for visitors,3578.52
+2021,September,2021-09-01,Accommodation services for visitors,3705.8
+2021,October,2021-10-01,Accommodation services for visitors,4936.85
+2021,November,2021-11-01,Accommodation services for visitors,5011.29
+2021,December,2021-12-01,Accommodation services for visitors,6606.52
+2022,January,2022-01-01,Accommodation services for visitors,39020.1
+2022,February,2022-02-01,Accommodation services for visitors,39644.77
+2022,March,2022-03-01,Accommodation services for visitors,48319.03
+2022,April,2022-04-01,Accommodation services for visitors,48602.3
+2022,May,2022-05-01,Accommodation services for visitors,38537.17
+2022,June,2022-06-01,Accommodation services for visitors,38475.91
+2022,July,2022-07-01,Accommodation services for visitors,28232.21
+2022,August,2022-08-01,Accommodation services for visitors,29130.85
+2022,September,2022-09-01,Accommodation services for visitors,28772.64
+2022,October,2022-10-01,Accommodation services for visitors,40891.91
+2022,November,2022-11-01,Accommodation services for visitors,40291.9
+2022,December,2022-12-01,Accommodation services for visitors,52543.61
+2023,January,2023-01-01,Accommodation services for visitors,102239.79
+2023,February,2023-02-01,Accommodation services for visitors,101143.15
+2023,March,2023-03-01,Accommodation services for visitors,135467.66
+2023,April,2023-04-01,Accommodation services for visitors,131824.81
+2023,May,2023-05-01,Accommodation services for visitors,106142.26
+2023,June,2023-06-01,Accommodation services for visitors,99158.72
+2023,July,2023-07-01,Accommodation services for visitors,80659.76
+2023,August,2023-08-01,Accommodation services for visitors,79546.14
+2023,September,2023-09-01,Accommodation services for visitors,75862.02
+2023,October,2023-10-01,Accommodation services for visitors,103154.92
+2023,November,2023-11-01,Accommodation services for visitors,105462.89
+2023,December,2023-12-01,Accommodation services for visitors,141479.68
+2024,January,2024-01-01,Accommodation services for visitors,117949.56
+2024,February,2024-02-01,Accommodation services for visitors,118623.11
+2024,March,2024-03-01,Accommodation services for visitors,147616.3
+2024,April,2024-04-01,Accommodation services for visitors,149421.44
+2024,May,2024-05-01,Accommodation services for visitors,124245.44
+2024,June,2024-06-01,Accommodation services for visitors,109830.15
+2024,July,2024-07-01,Accommodation services for visitors,88610.28
+2024,August,2024-08-01,Accommodation services for visitors,89716.99
+2024,September,2024-09-01,Accommodation services for visitors,90036.88
+2024,October,2024-10-01,Accommodation services for visitors,117664.89
+2024,November,2024-11-01,Accommodation services for visitors,112721.44
+2024,December,2024-12-01,Accommodation services for visitors,162220.61
+2025,January,2025-01-01,Accommodation services for visitors,127840.33
+2025,February,2025-02-01,Accommodation services for visitors,115949.1
+2025,March,2025-03-01,Accommodation services for visitors,155864.63
+2025,April,2025-04-01,Accommodation services for visitors,150430.09
+2025,May,2025-05-01,Accommodation services for visitors,121318.36
+2025,June,2025-06-01,Accommodation services for visitors,117702.82
+2025,July,2025-07-01,Accommodation services for visitors,90241.83
+2025,August,2025-08-01,Accommodation services for visitors,94711.69
+2025,September,2025-09-01,Accommodation services for visitors,92749.85
+2025,October,2025-10-01,Accommodation services for visitors,127858.42
+2025,November,2025-11-01,Accommodation services for visitors,125835.11
+2025,December,2025-12-01,Accommodation services for visitors,166243.03
+2000,January,2000-01-01,Food and beverage serving services,6854.74
+2000,February,2000-02-01,Food and beverage serving services,6599.73
+2000,March,2000-03-01,Food and beverage serving services,8344.68
+2000,April,2000-04-01,Food and beverage serving services,8069.98
+2000,May,2000-05-01,Food and beverage serving services,6526.94
+2000,June,2000-06-01,Food and beverage serving services,6377.65
+2000,July,2000-07-01,Food and beverage serving services,5030.49
+2000,August,2000-08-01,Food and beverage serving services,4712.76
+2000,September,2000-09-01,Food and beverage serving services,5000.12
+2000,October,2000-10-01,Food and beverage serving services,6476.68
+2000,November,2000-11-01,Food and beverage serving services,6742.82
+2000,December,2000-12-01,Food and beverage serving services,8991.91
+2001,January,2001-01-01,Food and beverage serving services,10164.83
+2001,February,2001-02-01,Food and beverage serving services,9849.69
+2001,March,2001-03-01,Food and beverage serving services,11479.79
+2001,April,2001-04-01,Food and beverage serving services,12023.79
+2001,May,2001-05-01,Food and beverage serving services,9299.5
+2001,June,2001-06-01,Food and beverage serving services,9488.53
+2001,July,2001-07-01,Food and beverage serving services,7556.52
+2001,August,2001-08-01,Food and beverage serving services,7367.05
+2001,September,2001-09-01,Food and beverage serving services,7077.22
+2001,October,2001-10-01,Food and beverage serving services,9345.27
+2001,November,2001-11-01,Food and beverage serving services,9647.87
+2001,December,2001-12-01,Food and beverage serving services,12536.93
+2002,January,2002-01-01,Food and beverage serving services,12187.23
+2002,February,2002-02-01,Food and beverage serving services,12554.07
+2002,March,2002-03-01,Food and beverage serving services,16085.92
+2002,April,2002-04-01,Food and beverage serving services,15831.0
+2002,May,2002-05-01,Food and beverage serving services,11582.71
+2002,June,2002-06-01,Food and beverage serving services,12551.22
+2002,July,2002-07-01,Food and beverage serving services,9348.4
+2002,August,2002-08-01,Food and beverage serving services,9444.07
+2002,September,2002-09-01,Food and beverage serving services,9780.53
+2002,October,2002-10-01,Food and beverage serving services,11667.8
+2002,November,2002-11-01,Food and beverage serving services,12217.1
+2002,December,2002-12-01,Food and beverage serving services,17088.49
+2003,January,2003-01-01,Food and beverage serving services,14859.81
+2003,February,2003-02-01,Food and beverage serving services,16290.74
+2003,March,2003-03-01,Food and beverage serving services,19715.48
+2003,April,2003-04-01,Food and beverage serving services,19995.24
+2003,May,2003-05-01,Food and beverage serving services,15332.79
+2003,June,2003-06-01,Food and beverage serving services,15980.83
+2003,July,2003-07-01,Food and beverage serving services,12075.03
+2003,August,2003-08-01,Food and beverage serving services,11781.73
+2003,September,2003-09-01,Food and beverage serving services,11782.27
+2003,October,2003-10-01,Food and beverage serving services,15726.51
+2003,November,2003-11-01,Food and beverage serving services,15195.95
+2003,December,2003-12-01,Food and beverage serving services,20966.78
+2004,January,2004-01-01,Food and beverage serving services,18633.79
+2004,February,2004-02-01,Food and beverage serving services,18934.76
+2004,March,2004-03-01,Food and beverage serving services,24101.17
+2004,April,2004-04-01,Food and beverage serving services,22656.24
+2004,May,2004-05-01,Food and beverage serving services,18649.25
+2004,June,2004-06-01,Food and beverage serving services,19551.41
+2004,July,2004-07-01,Food and beverage serving services,13726.4
+2004,August,2004-08-01,Food and beverage serving services,13693.26
+2004,September,2004-09-01,Food and beverage serving services,14124.79
+2004,October,2004-10-01,Food and beverage serving services,19193.64
+2004,November,2004-11-01,Food and beverage serving services,18725.86
+2004,December,2004-12-01,Food and beverage serving services,26278.79
+2005,January,2005-01-01,Food and beverage serving services,22346.58
+2005,February,2005-02-01,Food and beverage serving services,22336.8
+2005,March,2005-03-01,Food and beverage serving services,27685.94
+2005,April,2005-04-01,Food and beverage serving services,29134.92
+2005,May,2005-05-01,Food and beverage serving services,21652.49
+2005,June,2005-06-01,Food and beverage serving services,20477.09
+2005,July,2005-07-01,Food and beverage serving services,17126.34
+2005,August,2005-08-01,Food and beverage serving services,16115.57
+2005,September,2005-09-01,Food and beverage serving services,16392.82
+2005,October,2005-10-01,Food and beverage serving services,22642.5
+2005,November,2005-11-01,Food and beverage serving services,20739.35
+2005,December,2005-12-01,Food and beverage serving services,28307.49
+2006,January,2006-01-01,Food and beverage serving services,24065.1
+2006,February,2006-02-01,Food and beverage serving services,24677.22
+2006,March,2006-03-01,Food and beverage serving services,32016.12
+2006,April,2006-04-01,Food and beverage serving services,32096.27
+2006,May,2006-05-01,Food and beverage serving services,25489.01
+2006,June,2006-06-01,Food and beverage serving services,24208.06
+2006,July,2006-07-01,Food and beverage serving services,17645.65
+2006,August,2006-08-01,Food and beverage serving services,18990.53
+2006,September,2006-09-01,Food and beverage serving services,18691.27
+2006,October,2006-10-01,Food and beverage serving services,25627.87
+2006,November,2006-11-01,Food and beverage serving services,25811.83
+2006,December,2006-12-01,Food and beverage serving services,34268.84
+2007,January,2007-01-01,Food and beverage serving services,28225.45
+2007,February,2007-02-01,Food and beverage serving services,27785.91
+2007,March,2007-03-01,Food and beverage serving services,35043.72
+2007,April,2007-04-01,Food and beverage serving services,33765.95
+2007,May,2007-05-01,Food and beverage serving services,27447.45
+2007,June,2007-06-01,Food and beverage serving services,27759.05
+2007,July,2007-07-01,Food and beverage serving services,21206.59
+2007,August,2007-08-01,Food and beverage serving services,20452.63
+2007,September,2007-09-01,Food and beverage serving services,21020.71
+2007,October,2007-10-01,Food and beverage serving services,27376.06
+2007,November,2007-11-01,Food and beverage serving services,27498.83
+2007,December,2007-12-01,Food and beverage serving services,38181.9
+2008,January,2008-01-01,Food and beverage serving services,29558.37
+2008,February,2008-02-01,Food and beverage serving services,30215.36
+2008,March,2008-03-01,Food and beverage serving services,37550.25
+2008,April,2008-04-01,Food and beverage serving services,36546.48
+2008,May,2008-05-01,Food and beverage serving services,30798.42
+2008,June,2008-06-01,Food and beverage serving services,32144.94
+2008,July,2008-07-01,Food and beverage serving services,23377.07
+2008,August,2008-08-01,Food and beverage serving services,23718.5
+2008,September,2008-09-01,Food and beverage serving services,24349.05
+2008,October,2008-10-01,Food and beverage serving services,32690.31
+2008,November,2008-11-01,Food and beverage serving services,31372.91
+2008,December,2008-12-01,Food and beverage serving services,44164.9
+2009,January,2009-01-01,Food and beverage serving services,34575.31
+2009,February,2009-02-01,Food and beverage serving services,33613.81
+2009,March,2009-03-01,Food and beverage serving services,42331.46
+2009,April,2009-04-01,Food and beverage serving services,41185.69
+2009,May,2009-05-01,Food and beverage serving services,33561.33
+2009,June,2009-06-01,Food and beverage serving services,34109.68
+2009,July,2009-07-01,Food and beverage serving services,26483.43
+2009,August,2009-08-01,Food and beverage serving services,27194.99
+2009,September,2009-09-01,Food and beverage serving services,24787.72
+2009,October,2009-10-01,Food and beverage serving services,34886.36
+2009,November,2009-11-01,Food and beverage serving services,33403.68
+2009,December,2009-12-01,Food and beverage serving services,47210.91
+2010,January,2010-01-01,Food and beverage serving services,37021.32
+2010,February,2010-02-01,Food and beverage serving services,35125.98
+2010,March,2010-03-01,Food and beverage serving services,47753.2
+2010,April,2010-04-01,Food and beverage serving services,45616.12
+2010,May,2010-05-01,Food and beverage serving services,36572.17
+2010,June,2010-06-01,Food and beverage serving services,35974.68
+2010,July,2010-07-01,Food and beverage serving services,27328.46
+2010,August,2010-08-01,Food and beverage serving services,28233.44
+2010,September,2010-09-01,Food and beverage serving services,27717.35
+2010,October,2010-10-01,Food and beverage serving services,37533.95
+2010,November,2010-11-01,Food and beverage serving services,37571.04
+2010,December,2010-12-01,Food and beverage serving services,52164.07
+2011,January,2011-01-01,Food and beverage serving services,38902.94
+2011,February,2011-02-01,Food and beverage serving services,37565.63
+2011,March,2011-03-01,Food and beverage serving services,50707.06
+2011,April,2011-04-01,Food and beverage serving services,48645.33
+2011,May,2011-05-01,Food and beverage serving services,40621.51
+2011,June,2011-06-01,Food and beverage serving services,39759.25
+2011,July,2011-07-01,Food and beverage serving services,29364.39
+2011,August,2011-08-01,Food and beverage serving services,29788.83
+2011,September,2011-09-01,Food and beverage serving services,31205.87
+2011,October,2011-10-01,Food and beverage serving services,41756.37
+2011,November,2011-11-01,Food and beverage serving services,39388.98
+2011,December,2011-12-01,Food and beverage serving services,53319.68
+2012,January,2012-01-01,Food and beverage serving services,44828.2
+2012,February,2012-02-01,Food and beverage serving services,42324.38
+2012,March,2012-03-01,Food and beverage serving services,54825.02
+2012,April,2012-04-01,Food and beverage serving services,54240.5
+2012,May,2012-05-01,Food and beverage serving services,43835.05
+2012,June,2012-06-01,Food and beverage serving services,42340.4
+2012,July,2012-07-01,Food and beverage serving services,31016.42
+2012,August,2012-08-01,Food and beverage serving services,30544.09
+2012,September,2012-09-01,Food and beverage serving services,31477.79
+2012,October,2012-10-01,Food and beverage serving services,42828.54
+2012,November,2012-11-01,Food and beverage serving services,43044.13
+2012,December,2012-12-01,Food and beverage serving services,62032.35
+2013,January,2013-01-01,Food and beverage serving services,47634.08
+2013,February,2013-02-01,Food and beverage serving services,44773.65
+2013,March,2013-03-01,Food and beverage serving services,58231.59
+2013,April,2013-04-01,Food and beverage serving services,56926.63
+2013,May,2013-05-01,Food and beverage serving services,45711.03
+2013,June,2013-06-01,Food and beverage serving services,46360.67
+2013,July,2013-07-01,Food and beverage serving services,35220.55
+2013,August,2013-08-01,Food and beverage serving services,34226.33
+2013,September,2013-09-01,Food and beverage serving services,35681.84
+2013,October,2013-10-01,Food and beverage serving services,44524.89
+2013,November,2013-11-01,Food and beverage serving services,46113.11
+2013,December,2013-12-01,Food and beverage serving services,67091.31
+2014,January,2014-01-01,Food and beverage serving services,48976.46
+2014,February,2014-02-01,Food and beverage serving services,50742.69
+2014,March,2014-03-01,Food and beverage serving services,60980.56
+2014,April,2014-04-01,Food and beverage serving services,61873.17
+2014,May,2014-05-01,Food and beverage serving services,48568.0
+2014,June,2014-06-01,Food and beverage serving services,48402.16
+2014,July,2014-07-01,Food and beverage serving services,35634.9
+2014,August,2014-08-01,Food and beverage serving services,36959.18
+2014,September,2014-09-01,Food and beverage serving services,35556.03
+2014,October,2014-10-01,Food and beverage serving services,49622.31
+2014,November,2014-11-01,Food and beverage serving services,50234.88
+2014,December,2014-12-01,Food and beverage serving services,66400.88
+2015,January,2015-01-01,Food and beverage serving services,52646.4
+2015,February,2015-02-01,Food and beverage serving services,53825.62
+2015,March,2015-03-01,Food and beverage serving services,65763.35
+2015,April,2015-04-01,Food and beverage serving services,68241.01
+2015,May,2015-05-01,Food and beverage serving services,50184.85
+2015,June,2015-06-01,Food and beverage serving services,52567.77
+2015,July,2015-07-01,Food and beverage serving services,37448.18
+2015,August,2015-08-01,Food and beverage serving services,38040.51
+2015,September,2015-09-01,Food and beverage serving services,41456.36
+2015,October,2015-10-01,Food and beverage serving services,54528.51
+2015,November,2015-11-01,Food and beverage serving services,51956.23
+2015,December,2015-12-01,Food and beverage serving services,68456.91
+2016,January,2016-01-01,Food and beverage serving services,50054.43
+2016,February,2016-02-01,Food and beverage serving services,54044.83
+2016,March,2016-03-01,Food and beverage serving services,73662.5
+2016,April,2016-04-01,Food and beverage serving services,69571.76
+2016,May,2016-05-01,Food and beverage serving services,54018.33
+2016,June,2016-06-01,Food and beverage serving services,55707.18
+2016,July,2016-07-01,Food and beverage serving services,39275.87
+2016,August,2016-08-01,Food and beverage serving services,40837.93
+2016,September,2016-09-01,Food and beverage serving services,41328.44
+2016,October,2016-10-01,Food and beverage serving services,54798.71
+2016,November,2016-11-01,Food and beverage serving services,56244.05
+2016,December,2016-12-01,Food and beverage serving services,74936.71
+2017,January,2017-01-01,Food and beverage serving services,58349.5
+2017,February,2017-02-01,Food and beverage serving services,56021.3
+2017,March,2017-03-01,Food and beverage serving services,73429.15
+2017,April,2017-04-01,Food and beverage serving services,74997.48
+2017,May,2017-05-01,Food and beverage serving services,55537.75
+2017,June,2017-06-01,Food and beverage serving services,55679.25
+2017,July,2017-07-01,Food and beverage serving services,44621.18
+2017,August,2017-08-01,Food and beverage serving services,42655.68
+2017,September,2017-09-01,Food and beverage serving services,44708.75
+2017,October,2017-10-01,Food and beverage serving services,56443.18
+2017,November,2017-11-01,Food and beverage serving services,59699.57
+2017,December,2017-12-01,Food and beverage serving services,77528.13
+2018,January,2018-01-01,Food and beverage serving services,61897.22
+2018,February,2018-02-01,Food and beverage serving services,64304.61
+2018,March,2018-03-01,Food and beverage serving services,75943.47
+2018,April,2018-04-01,Food and beverage serving services,74609.05
+2018,May,2018-05-01,Food and beverage serving services,60594.85
+2018,June,2018-06-01,Food and beverage serving services,62254.88
+2018,July,2018-07-01,Food and beverage serving services,43902.19
+2018,August,2018-08-01,Food and beverage serving services,46947.02
+2018,September,2018-09-01,Food and beverage serving services,45321.47
+2018,October,2018-10-01,Food and beverage serving services,63536.4
+2018,November,2018-11-01,Food and beverage serving services,57009.63
+2018,December,2018-12-01,Food and beverage serving services,80962.24
+2019,January,2019-01-01,Food and beverage serving services,61276.73
+2019,February,2019-02-01,Food and beverage serving services,62942.38
+2019,March,2019-03-01,Food and beverage serving services,81277.15
+2019,April,2019-04-01,Food and beverage serving services,80243.93
+2019,May,2019-05-01,Food and beverage serving services,64051.57
+2019,June,2019-06-01,Food and beverage serving services,64233.95
+2019,July,2019-07-01,Food and beverage serving services,48701.99
+2019,August,2019-08-01,Food and beverage serving services,46942.04
+2019,September,2019-09-01,Food and beverage serving services,49433.12
+2019,October,2019-10-01,Food and beverage serving services,65825.27
+2019,November,2019-11-01,Food and beverage serving services,65287.71
+2019,December,2019-12-01,Food and beverage serving services,88586.69
+2020,January,2020-01-01,Food and beverage serving services,70338.23
+2020,February,2020-02-01,Food and beverage serving services,73974.72
+2020,March,2020-03-01,Food and beverage serving services,12417.16
+2020,April,2020-04-01,Food and beverage serving services,12335.0
+2020,May,2020-05-01,Food and beverage serving services,9734.6
+2020,June,2020-06-01,Food and beverage serving services,9651.32
+2020,July,2020-07-01,Food and beverage serving services,7190.93
+2020,August,2020-08-01,Food and beverage serving services,7270.64
+2020,September,2020-09-01,Food and beverage serving services,7453.97
+2020,October,2020-10-01,Food and beverage serving services,10059.64
+2020,November,2020-11-01,Food and beverage serving services,9975.03
+2020,December,2020-12-01,Food and beverage serving services,13136.87
+2021,January,2021-01-01,Food and beverage serving services,4316.43
+2021,February,2021-02-01,Food and beverage serving services,4296.16
+2021,March,2021-03-01,Food and beverage serving services,5228.5
+2021,April,2021-04-01,Food and beverage serving services,5150.75
+2021,May,2021-05-01,Food and beverage serving services,4272.08
+2021,June,2021-06-01,Food and beverage serving services,4226.63
+2021,July,2021-07-01,Food and beverage serving services,3015.25
+2021,August,2021-08-01,Food and beverage serving services,3145.77
+2021,September,2021-09-01,Food and beverage serving services,3176.98
+2021,October,2021-10-01,Food and beverage serving services,4089.49
+2021,November,2021-11-01,Food and beverage serving services,4226.86
+2021,December,2021-12-01,Food and beverage serving services,5426.31
+2022,January,2022-01-01,Food and beverage serving services,34833.94
+2022,February,2022-02-01,Food and beverage serving services,34745.29
+2022,March,2022-03-01,Food and beverage serving services,41547.13
+2022,April,2022-04-01,Food and beverage serving services,42320.74
+2022,May,2022-05-01,Food and beverage serving services,31070.07
+2022,June,2022-06-01,Food and beverage serving services,32329.59
+2022,July,2022-07-01,Food and beverage serving services,24897.18
+2022,August,2022-08-01,Food and beverage serving services,24310.65
+2022,September,2022-09-01,Food and beverage serving services,25656.9
+2022,October,2022-10-01,Food and beverage serving services,35498.19
+2022,November,2022-11-01,Food and beverage serving services,32309.22
+2022,December,2022-12-01,Food and beverage serving services,44077.48
+2023,January,2023-01-01,Food and beverage serving services,89489.67
+2023,February,2023-02-01,Food and beverage serving services,93157.01
+2023,March,2023-03-01,Food and beverage serving services,107004.15
+2023,April,2023-04-01,Food and beverage serving services,111907.36
+2023,May,2023-05-01,Food and beverage serving services,93717.32
+2023,June,2023-06-01,Food and beverage serving services,84458.64
+2023,July,2023-07-01,Food and beverage serving services,64085.13
+2023,August,2023-08-01,Food and beverage serving services,65799.54
+2023,September,2023-09-01,Food and beverage serving services,65605.64
+2023,October,2023-10-01,Food and beverage serving services,91028.28
+2023,November,2023-11-01,Food and beverage serving services,89506.23
+2023,December,2023-12-01,Food and beverage serving services,113575.77
+2024,January,2024-01-01,Food and beverage serving services,102520.9
+2024,February,2024-02-01,Food and beverage serving services,99210.58
+2024,March,2024-03-01,Food and beverage serving services,131024.84
+2024,April,2024-04-01,Food and beverage serving services,123823.74
+2024,May,2024-05-01,Food and beverage serving services,99031.65
+2024,June,2024-06-01,Food and beverage serving services,102598.81
+2024,July,2024-07-01,Food and beverage serving services,77452.93
+2024,August,2024-08-01,Food and beverage serving services,76737.77
+2024,September,2024-09-01,Food and beverage serving services,71890.88
+2024,October,2024-10-01,Food and beverage serving services,102589.42
+2024,November,2024-11-01,Food and beverage serving services,97827.12
+2024,December,2024-12-01,Food and beverage serving services,137257.78
+2025,January,2025-01-01,Food and beverage serving services,101865.13
+2025,February,2025-02-01,Food and beverage serving services,107834.92
+2025,March,2025-03-01,Food and beverage serving services,129794.02
+2025,April,2025-04-01,Food and beverage serving services,127894.45
+2025,May,2025-05-01,Food and beverage serving services,108688.85
+2025,June,2025-06-01,Food and beverage serving services,107181.53
+2025,July,2025-07-01,Food and beverage serving services,78337.59
+2025,August,2025-08-01,Food and beverage serving services,83282.04
+2025,September,2025-09-01,Food and beverage serving services,78752.57
+2025,October,2025-10-01,Food and beverage serving services,106512.62
+2025,November,2025-11-01,Food and beverage serving services,107268.58
+2025,December,2025-12-01,Food and beverage serving services,140983.15
+2000,January,2000-01-01,Transport services,9593.21
+2000,February,2000-02-01,Transport services,9308.13
+2000,March,2000-03-01,Transport services,11678.37
+2000,April,2000-04-01,Transport services,12307.76
+2000,May,2000-05-01,Transport services,9164.21
+2000,June,2000-06-01,Transport services,8774.8
+2000,July,2000-07-01,Transport services,7437.51
+2000,August,2000-08-01,Transport services,7637.23
+2000,September,2000-09-01,Transport services,7008.38
+2000,October,2000-10-01,Transport services,8909.87
+2000,November,2000-11-01,Transport services,9371.4
+2000,December,2000-12-01,Transport services,12660.69
+2001,January,2001-01-01,Transport services,13346.07
+2001,February,2001-02-01,Transport services,12974.21
+2001,March,2001-03-01,Transport services,17069.9
+2001,April,2001-04-01,Transport services,17042.19
+2001,May,2001-05-01,Transport services,12820.79
+2001,June,2001-06-01,Transport services,13704.1
+2001,July,2001-07-01,Transport services,10686.84
+2001,August,2001-08-01,Transport services,10118.84
+2001,September,2001-09-01,Transport services,9965.04
+2001,October,2001-10-01,Transport services,13365.37
+2001,November,2001-11-01,Transport services,13670.3
+2001,December,2001-12-01,Transport services,17179.62
+2002,January,2002-01-01,Transport services,17792.06
+2002,February,2002-02-01,Transport services,17497.35
+2002,March,2002-03-01,Transport services,23357.76
+2002,April,2002-04-01,Transport services,22015.29
+2002,May,2002-05-01,Transport services,18590.63
+2002,June,2002-06-01,Transport services,17118.5
+2002,July,2002-07-01,Transport services,13512.5
+2002,August,2002-08-01,Transport services,13405.79
+2002,September,2002-09-01,Transport services,12932.37
+2002,October,2002-10-01,Transport services,17798.97
+2002,November,2002-11-01,Transport services,18348.77
+2002,December,2002-12-01,Transport services,23669.23
+2003,January,2003-01-01,Transport services,20830.56
+2003,February,2003-02-01,Transport services,21932.87
+2003,March,2003-03-01,Transport services,26687.93
+2003,April,2003-04-01,Transport services,27148.83
+2003,May,2003-05-01,Transport services,21890.72
+2003,June,2003-06-01,Transport services,20821.55
+2003,July,2003-07-01,Transport services,15660.6
+2003,August,2003-08-01,Transport services,16696.35
+2003,September,2003-09-01,Transport services,16200.23
+2003,October,2003-10-01,Transport services,20255.98
+2003,November,2003-11-01,Transport services,22461.12
+2003,December,2003-12-01,Transport services,29867.06
+2004,January,2004-01-01,Transport services,24910.07
+2004,February,2004-02-01,Transport services,24449.62
+2004,March,2004-03-01,Transport services,32616.86
+2004,April,2004-04-01,Transport services,32152.51
+2004,May,2004-05-01,Transport services,27274.71
+2004,June,2004-06-01,Transport services,25776.1
+2004,July,2004-07-01,Transport services,19313.47
+2004,August,2004-08-01,Transport services,18995.81
+2004,September,2004-09-01,Transport services,19559.22
+2004,October,2004-10-01,Transport services,25932.57
+2004,November,2004-11-01,Transport services,26411.11
+2004,December,2004-12-01,Transport services,33827.1
+2005,January,2005-01-01,Transport services,29739.41
+2005,February,2005-02-01,Transport services,29699.91
+2005,March,2005-03-01,Transport services,38559.86
+2005,April,2005-04-01,Transport services,39359.41
+2005,May,2005-05-01,Transport services,29718.23
+2005,June,2005-06-01,Transport services,29749.02
+2005,July,2005-07-01,Transport services,22812.7
+2005,August,2005-08-01,Transport services,22433.14
+2005,September,2005-09-01,Transport services,23245.25
+2005,October,2005-10-01,Transport services,28097.43
+2005,November,2005-11-01,Transport services,29385.68
+2005,December,2005-12-01,Transport services,39724.72
+2006,January,2006-01-01,Transport services,31973.61
+2006,February,2006-02-01,Transport services,33372.36
+2006,March,2006-03-01,Transport services,41777.93
+2006,April,2006-04-01,Transport services,42698.14
+2006,May,2006-05-01,Transport services,35513.28
+2006,June,2006-06-01,Transport services,34113.19
+2006,July,2006-07-01,Transport services,24977.33
+2006,August,2006-08-01,Transport services,25730.34
+2006,September,2006-09-01,Transport services,26585.64
+2006,October,2006-10-01,Transport services,33359.65
+2006,November,2006-11-01,Transport services,33427.06
+2006,December,2006-12-01,Transport services,47171.29
+2007,January,2007-01-01,Transport services,38119.86
+2007,February,2007-02-01,Transport services,39120.32
+2007,March,2007-03-01,Transport services,47948.99
+2007,April,2007-04-01,Transport services,48978.36
+2007,May,2007-05-01,Transport services,37183.27
+2007,June,2007-06-01,Transport services,38360.99
+2007,July,2007-07-01,Transport services,28599.26
+2007,August,2007-08-01,Transport services,27731.33
+2007,September,2007-09-01,Transport services,27431.21
+2007,October,2007-10-01,Transport services,39164.37
+2007,November,2007-11-01,Transport services,37970.87
+2007,December,2007-12-01,Transport services,50217.31
+2008,January,2008-01-01,Transport services,42007.49
+2008,February,2008-02-01,Transport services,43554.71
+2008,March,2008-03-01,Transport services,49058.11
+2008,April,2008-04-01,Transport services,50296.86
+2008,May,2008-05-01,Transport services,40962.63
+2008,June,2008-06-01,Transport services,43975.79
+2008,July,2008-07-01,Transport services,31864.65
+2008,August,2008-08-01,Transport services,32324.13
+2008,September,2008-09-01,Transport services,30516.02
+2008,October,2008-10-01,Transport services,40714.09
+2008,November,2008-11-01,Transport services,42695.02
+2008,December,2008-12-01,Transport services,56973.64
+2009,January,2009-01-01,Transport services,47301.4
+2009,February,2009-02-01,Transport services,46273.33
+2009,March,2009-03-01,Transport services,58654.55
+2009,April,2009-04-01,Transport services,58445.1
+2009,May,2009-05-01,Transport services,47621.14
+2009,June,2009-06-01,Transport services,47661.96
+2009,July,2009-07-01,Transport services,33205.42
+2009,August,2009-08-01,Transport services,32548.51
+2009,September,2009-09-01,Transport services,35950.37
+2009,October,2009-10-01,Transport services,48193.47
+2009,November,2009-11-01,Transport services,45110.48
+2009,December,2009-12-01,Transport services,59317.5
+2010,January,2010-01-01,Transport services,49395.78
+2010,February,2010-02-01,Transport services,50624.75
+2010,March,2010-03-01,Transport services,64881.71
+2010,April,2010-04-01,Transport services,62515.34
+2010,May,2010-05-01,Transport services,48700.25
+2010,June,2010-06-01,Transport services,47929.87
+2010,July,2010-07-01,Transport services,36949.78
+2010,August,2010-08-01,Transport services,36605.47
+2010,September,2010-09-01,Transport services,35812.28
+2010,October,2010-10-01,Transport services,52276.46
+2010,November,2010-11-01,Transport services,51887.01
+2010,December,2010-12-01,Transport services,68752.73
+2011,January,2011-01-01,Transport services,53193.64
+2011,February,2011-02-01,Transport services,56108.1
+2011,March,2011-03-01,Transport services,69693.26
+2011,April,2011-04-01,Transport services,69288.96
+2011,May,2011-05-01,Transport services,56755.77
+2011,June,2011-06-01,Transport services,55747.63
+2011,July,2011-07-01,Transport services,41939.52
+2011,August,2011-08-01,Transport services,41812.61
+2011,September,2011-09-01,Transport services,41448.13
+2011,October,2011-10-01,Transport services,51777.72
+2011,November,2011-11-01,Transport services,54842.12
+2011,December,2011-12-01,Transport services,72619.33
+2012,January,2012-01-01,Transport services,56020.72
+2012,February,2012-02-01,Transport services,61196.89
+2012,March,2012-03-01,Transport services,76599.18
+2012,April,2012-04-01,Transport services,75791.35
+2012,May,2012-05-01,Transport services,58703.57
+2012,June,2012-06-01,Transport services,60618.05
+2012,July,2012-07-01,Transport services,43708.95
+2012,August,2012-08-01,Transport services,43958.97
+2012,September,2012-09-01,Transport services,42259.83
+2012,October,2012-10-01,Transport services,58951.36
+2012,November,2012-11-01,Transport services,58363.07
+2012,December,2012-12-01,Transport services,75574.15
+2013,January,2013-01-01,Transport services,62754.27
+2013,February,2013-02-01,Transport services,62700.47
+2013,March,2013-03-01,Transport services,82800.18
+2013,April,2013-04-01,Transport services,80671.08
+2013,May,2013-05-01,Transport services,62872.38
+2013,June,2013-06-01,Transport services,63319.9
+2013,July,2013-07-01,Transport services,47200.62
+2013,August,2013-08-01,Transport services,46851.15
+2013,September,2013-09-01,Transport services,45607.39
+2013,October,2013-10-01,Transport services,62565.99
+2013,November,2013-11-01,Transport services,61444.01
+2013,December,2013-12-01,Transport services,81665.96
+2014,January,2014-01-01,Transport services,67476.9
+2014,February,2014-02-01,Transport services,67237.74
+2014,March,2014-03-01,Transport services,78619.31
+2014,April,2014-04-01,Transport services,82766.33
+2014,May,2014-05-01,Transport services,68442.82
+2014,June,2014-06-01,Transport services,68569.47
+2014,July,2014-07-01,Transport services,51377.18
+2014,August,2014-08-01,Transport services,49901.43
+2014,September,2014-09-01,Transport services,48579.65
+2014,October,2014-10-01,Transport services,64297.06
+2014,November,2014-11-01,Transport services,67144.71
+2014,December,2014-12-01,Transport services,90738.69
+2015,January,2015-01-01,Transport services,73467.38
+2015,February,2015-02-01,Transport services,73069.81
+2015,March,2015-03-01,Transport services,88068.73
+2015,April,2015-04-01,Transport services,85119.11
+2015,May,2015-05-01,Transport services,70058.41
+2015,June,2015-06-01,Transport services,71196.56
+2015,July,2015-07-01,Transport services,52730.06
+2015,August,2015-08-01,Transport services,52131.94
+2015,September,2015-09-01,Transport services,53454.16
+2015,October,2015-10-01,Transport services,69666.15
+2015,November,2015-11-01,Transport services,69402.78
+2015,December,2015-12-01,Transport services,96385.28
+2016,January,2016-01-01,Transport services,75935.02
+2016,February,2016-02-01,Transport services,77424.83
+2016,March,2016-03-01,Transport services,96864.91
+2016,April,2016-04-01,Transport services,92793.25
+2016,May,2016-05-01,Transport services,75752.29
+2016,June,2016-06-01,Transport services,80177.27
+2016,July,2016-07-01,Transport services,55636.78
+2016,August,2016-08-01,Transport services,53985.94
+2016,September,2016-09-01,Transport services,54426.61
+2016,October,2016-10-01,Transport services,76929.09
+2016,November,2016-11-01,Transport services,76933.25
+2016,December,2016-12-01,Transport services,103397.54
+2017,January,2017-01-01,Transport services,80724.72
+2017,February,2017-02-01,Transport services,71642.19
+2017,March,2017-03-01,Transport services,98515.95
+2017,April,2017-04-01,Transport services,101920.14
+2017,May,2017-05-01,Transport services,75252.41
+2017,June,2017-06-01,Transport services,77000.14
+2017,July,2017-07-01,Transport services,57096.29
+2017,August,2017-08-01,Transport services,56848.39
+2017,September,2017-09-01,Transport services,57843.94
+2017,October,2017-10-01,Transport services,81223.11
+2017,November,2017-11-01,Transport services,82180.9
+2017,December,2017-12-01,Transport services,104088.57
+2018,January,2018-01-01,Transport services,86250.89
+2018,February,2018-02-01,Transport services,81675.07
+2018,March,2018-03-01,Transport services,107350.49
+2018,April,2018-04-01,Transport services,101699.54
+2018,May,2018-05-01,Transport services,81908.77
+2018,June,2018-06-01,Transport services,82482.54
+2018,July,2018-07-01,Transport services,67026.51
+2018,August,2018-08-01,Transport services,62753.72
+2018,September,2018-09-01,Transport services,59892.65
+2018,October,2018-10-01,Transport services,83959.75
+2018,November,2018-11-01,Transport services,80702.36
+2018,December,2018-12-01,Transport services,108525.5
+2019,January,2019-01-01,Transport services,90483.0
+2019,February,2019-02-01,Transport services,88164.2
+2019,March,2019-03-01,Transport services,111022.72
+2019,April,2019-04-01,Transport services,110148.76
+2019,May,2019-05-01,Transport services,88971.46
+2019,June,2019-06-01,Transport services,89205.01
+2019,July,2019-07-01,Transport services,62222.77
+2019,August,2019-08-01,Transport services,67382.58
+2019,September,2019-09-01,Transport services,64115.33
+2019,October,2019-10-01,Transport services,84270.83
+2019,November,2019-11-01,Transport services,87927.7
+2019,December,2019-12-01,Transport services,119210.36
+2020,January,2020-01-01,Transport services,92276.0
+2020,February,2020-02-01,Transport services,96586.02
+2020,March,2020-03-01,Transport services,16150.38
+2020,April,2020-04-01,Transport services,16622.52
+2020,May,2020-05-01,Transport services,13226.16
+2020,June,2020-06-01,Transport services,13443.56
+2020,July,2020-07-01,Transport services,10181.25
+2020,August,2020-08-01,Transport services,9791.49
+2020,September,2020-09-01,Transport services,10316.17
+2020,October,2020-10-01,Transport services,13487.82
+2020,November,2020-11-01,Transport services,12698.27
+2020,December,2020-12-01,Transport services,17106.33
+2021,January,2021-01-01,Transport services,5816.15
+2021,February,2021-02-01,Transport services,5779.73
+2021,March,2021-03-01,Transport services,7250.3
+2021,April,2021-04-01,Transport services,7266.76
+2021,May,2021-05-01,Transport services,5857.67
+2021,June,2021-06-01,Transport services,5983.71
+2021,July,2021-07-01,Transport services,4218.27
+2021,August,2021-08-01,Transport services,4210.3
+2021,September,2021-09-01,Transport services,4220.59
+2021,October,2021-10-01,Transport services,5868.73
+2021,November,2021-11-01,Transport services,6035.6
+2021,December,2021-12-01,Transport services,7753.06
+2022,January,2022-01-01,Transport services,43017.07
+2022,February,2022-02-01,Transport services,44130.05
+2022,March,2022-03-01,Transport services,56681.54
+2022,April,2022-04-01,Transport services,57161.68
+2022,May,2022-05-01,Transport services,45937.71
+2022,June,2022-06-01,Transport services,46561.33
+2022,July,2022-07-01,Transport services,34554.41
+2022,August,2022-08-01,Transport services,35978.68
+2022,September,2022-09-01,Transport services,34173.23
+2022,October,2022-10-01,Transport services,45304.38
+2022,November,2022-11-01,Transport services,47175.64
+2022,December,2022-12-01,Transport services,59892.66
+2023,January,2023-01-01,Transport services,121081.39
+2023,February,2023-02-01,Transport services,120050.43
+2023,March,2023-03-01,Transport services,148941.04
+2023,April,2023-04-01,Transport services,156731.08
+2023,May,2023-05-01,Transport services,117448.2
+2023,June,2023-06-01,Transport services,127079.65
+2023,July,2023-07-01,Transport services,89154.61
+2023,August,2023-08-01,Transport services,86322.85
+2023,September,2023-09-01,Transport services,89949.94
+2023,October,2023-10-01,Transport services,115817.99
+2023,November,2023-11-01,Transport services,116983.06
+2023,December,2023-12-01,Transport services,163495.46
+2024,January,2024-01-01,Transport services,136340.07
+2024,February,2024-02-01,Transport services,131601.81
+2024,March,2024-03-01,Transport services,172596.7
+2024,April,2024-04-01,Transport services,173452.13
+2024,May,2024-05-01,Transport services,139883.33
+2024,June,2024-06-01,Transport services,136234.79
+2024,July,2024-07-01,Transport services,104692.62
+2024,August,2024-08-01,Transport services,94903.62
+2024,September,2024-09-01,Transport services,99619.42
+2024,October,2024-10-01,Transport services,130616.79
+2024,November,2024-11-01,Transport services,134584.55
+2024,December,2024-12-01,Transport services,177937.91
+2025,January,2025-01-01,Transport services,136372.37
+2025,February,2025-02-01,Transport services,144794.43
+2025,March,2025-03-01,Transport services,170447.15
+2025,April,2025-04-01,Transport services,173446.16
+2025,May,2025-05-01,Transport services,136100.54
+2025,June,2025-06-01,Transport services,137366.86
+2025,July,2025-07-01,Transport services,102810.22
+2025,August,2025-08-01,Transport services,104174.18
+2025,September,2025-09-01,Transport services,106385.18
+2025,October,2025-10-01,Transport services,143829.09
+2025,November,2025-11-01,Transport services,138328.61
+2025,December,2025-12-01,Transport services,188297.42
+2000,January,2000-01-01,Travel agencies and other reservation services,2886.86
+2000,February,2000-02-01,Travel agencies and other reservation services,2982.21
+2000,March,2000-03-01,Travel agencies and other reservation services,3843.05
+2000,April,2000-04-01,Travel agencies and other reservation services,3834.72
+2000,May,2000-05-01,Travel agencies and other reservation services,3009.08
+2000,June,2000-06-01,Travel agencies and other reservation services,3069.61
+2000,July,2000-07-01,Travel agencies and other reservation services,2275.59
+2000,August,2000-08-01,Travel agencies and other reservation services,2323.32
+2000,September,2000-09-01,Travel agencies and other reservation services,2262.04
+2000,October,2000-10-01,Travel agencies and other reservation services,2958.19
+2000,November,2000-11-01,Travel agencies and other reservation services,3020.22
+2000,December,2000-12-01,Travel agencies and other reservation services,3681.74
+2001,January,2001-01-01,Travel agencies and other reservation services,4136.58
+2001,February,2001-02-01,Travel agencies and other reservation services,3641.99
+2001,March,2001-03-01,Travel agencies and other reservation services,4847.69
+2001,April,2001-04-01,Travel agencies and other reservation services,5181.29
+2001,May,2001-05-01,Travel agencies and other reservation services,4148.19
+2001,June,2001-06-01,Travel agencies and other reservation services,3946.99
+2001,July,2001-07-01,Travel agencies and other reservation services,3001.68
+2001,August,2001-08-01,Travel agencies and other reservation services,3193.31
+2001,September,2001-09-01,Travel agencies and other reservation services,3022.66
+2001,October,2001-10-01,Travel agencies and other reservation services,4364.78
+2001,November,2001-11-01,Travel agencies and other reservation services,4089.37
+2001,December,2001-12-01,Travel agencies and other reservation services,5588.55
+2002,January,2002-01-01,Travel agencies and other reservation services,5352.69
+2002,February,2002-02-01,Travel agencies and other reservation services,5125.13
+2002,March,2002-03-01,Travel agencies and other reservation services,6189.44
+2002,April,2002-04-01,Travel agencies and other reservation services,6360.32
+2002,May,2002-05-01,Travel agencies and other reservation services,5099.61
+2002,June,2002-06-01,Travel agencies and other reservation services,4896.05
+2002,July,2002-07-01,Travel agencies and other reservation services,3799.41
+2002,August,2002-08-01,Travel agencies and other reservation services,3743.55
+2002,September,2002-09-01,Travel agencies and other reservation services,3934.97
+2002,October,2002-10-01,Travel agencies and other reservation services,5110.36
+2002,November,2002-11-01,Travel agencies and other reservation services,5061.75
+2002,December,2002-12-01,Travel agencies and other reservation services,6869.88
+2003,January,2003-01-01,Travel agencies and other reservation services,6047.22
+2003,February,2003-02-01,Travel agencies and other reservation services,6118.17
+2003,March,2003-03-01,Travel agencies and other reservation services,7283.57
+2003,April,2003-04-01,Travel agencies and other reservation services,7274.13
+2003,May,2003-05-01,Travel agencies and other reservation services,6206.09
+2003,June,2003-06-01,Travel agencies and other reservation services,5932.71
+2003,July,2003-07-01,Travel agencies and other reservation services,4313.76
+2003,August,2003-08-01,Travel agencies and other reservation services,4565.24
+2003,September,2003-09-01,Travel agencies and other reservation services,4567.89
+2003,October,2003-10-01,Travel agencies and other reservation services,5731.16
+2003,November,2003-11-01,Travel agencies and other reservation services,6048.37
+2003,December,2003-12-01,Travel agencies and other reservation services,8288.42
+2004,January,2004-01-01,Travel agencies and other reservation services,7070.94
+2004,February,2004-02-01,Travel agencies and other reservation services,7124.97
+2004,March,2004-03-01,Travel agencies and other reservation services,8372.28
+2004,April,2004-04-01,Travel agencies and other reservation services,8827.31
+2004,May,2004-05-01,Travel agencies and other reservation services,6928.92
+2004,June,2004-06-01,Travel agencies and other reservation services,6891.13
+2004,July,2004-07-01,Travel agencies and other reservation services,5381.27
+2004,August,2004-08-01,Travel agencies and other reservation services,5477.03
+2004,September,2004-09-01,Travel agencies and other reservation services,5526.61
+2004,October,2004-10-01,Travel agencies and other reservation services,7268.21
+2004,November,2004-11-01,Travel agencies and other reservation services,6969.38
+2004,December,2004-12-01,Travel agencies and other reservation services,9539.63
+2005,January,2005-01-01,Travel agencies and other reservation services,8408.41
+2005,February,2005-02-01,Travel agencies and other reservation services,8249.21
+2005,March,2005-03-01,Travel agencies and other reservation services,10314.46
+2005,April,2005-04-01,Travel agencies and other reservation services,10528.06
+2005,May,2005-05-01,Travel agencies and other reservation services,8204.71
+2005,June,2005-06-01,Travel agencies and other reservation services,8039.5
+2005,July,2005-07-01,Travel agencies and other reservation services,6087.84
+2005,August,2005-08-01,Travel agencies and other reservation services,6281.73
+2005,September,2005-09-01,Travel agencies and other reservation services,6165.05
+2005,October,2005-10-01,Travel agencies and other reservation services,8303.21
+2005,November,2005-11-01,Travel agencies and other reservation services,8384.55
+2005,December,2005-12-01,Travel agencies and other reservation services,10971.31
+2006,January,2006-01-01,Travel agencies and other reservation services,9503.17
+2006,February,2006-02-01,Travel agencies and other reservation services,9397.96
+2006,March,2006-03-01,Travel agencies and other reservation services,11185.15
+2006,April,2006-04-01,Travel agencies and other reservation services,12118.03
+2006,May,2006-05-01,Travel agencies and other reservation services,9152.76
+2006,June,2006-06-01,Travel agencies and other reservation services,8830.96
+2006,July,2006-07-01,Travel agencies and other reservation services,6750.77
+2006,August,2006-08-01,Travel agencies and other reservation services,6755.79
+2006,September,2006-09-01,Travel agencies and other reservation services,6980.17
+2006,October,2006-10-01,Travel agencies and other reservation services,9216.01
+2006,November,2006-11-01,Travel agencies and other reservation services,9198.45
+2006,December,2006-12-01,Travel agencies and other reservation services,12777.9
+2007,January,2007-01-01,Travel agencies and other reservation services,10301.38
+2007,February,2007-02-01,Travel agencies and other reservation services,10294.09
+2007,March,2007-03-01,Travel agencies and other reservation services,12903.47
+2007,April,2007-04-01,Travel agencies and other reservation services,12982.36
+2007,May,2007-05-01,Travel agencies and other reservation services,9552.53
+2007,June,2007-06-01,Travel agencies and other reservation services,10085.91
+2007,July,2007-07-01,Travel agencies and other reservation services,7147.82
+2007,August,2007-08-01,Travel agencies and other reservation services,7656.32
+2007,September,2007-09-01,Travel agencies and other reservation services,7646.99
+2007,October,2007-10-01,Travel agencies and other reservation services,10517.25
+2007,November,2007-11-01,Travel agencies and other reservation services,10560.72
+2007,December,2007-12-01,Travel agencies and other reservation services,13850.24
+2008,January,2008-01-01,Travel agencies and other reservation services,11015.41
+2008,February,2008-02-01,Travel agencies and other reservation services,11346.06
+2008,March,2008-03-01,Travel agencies and other reservation services,13757.71
+2008,April,2008-04-01,Travel agencies and other reservation services,13978.52
+2008,May,2008-05-01,Travel agencies and other reservation services,11514.13
+2008,June,2008-06-01,Travel agencies and other reservation services,10996.15
+2008,July,2008-07-01,Travel agencies and other reservation services,8590.19
+2008,August,2008-08-01,Travel agencies and other reservation services,8557.91
+2008,September,2008-09-01,Travel agencies and other reservation services,8147.22
+2008,October,2008-10-01,Travel agencies and other reservation services,11510.03
+2008,November,2008-11-01,Travel agencies and other reservation services,11417.65
+2008,December,2008-12-01,Travel agencies and other reservation services,15143.6
+2009,January,2009-01-01,Travel agencies and other reservation services,11971.12
+2009,February,2009-02-01,Travel agencies and other reservation services,11935.51
+2009,March,2009-03-01,Travel agencies and other reservation services,15067.11
+2009,April,2009-04-01,Travel agencies and other reservation services,15563.41
+2009,May,2009-05-01,Travel agencies and other reservation services,11900.07
+2009,June,2009-06-01,Travel agencies and other reservation services,12412.1
+2009,July,2009-07-01,Travel agencies and other reservation services,8846.18
+2009,August,2009-08-01,Travel agencies and other reservation services,9132.22
+2009,September,2009-09-01,Travel agencies and other reservation services,9218.7
+2009,October,2009-10-01,Travel agencies and other reservation services,13149.98
+2009,November,2009-11-01,Travel agencies and other reservation services,11745.08
+2009,December,2009-12-01,Travel agencies and other reservation services,17269.64
+2010,January,2010-01-01,Travel agencies and other reservation services,13141.38
+2010,February,2010-02-01,Travel agencies and other reservation services,13243.95
+2010,March,2010-03-01,Travel agencies and other reservation services,16411.28
+2010,April,2010-04-01,Travel agencies and other reservation services,16571.4
+2010,May,2010-05-01,Travel agencies and other reservation services,13022.25
+2010,June,2010-06-01,Travel agencies and other reservation services,13653.25
+2010,July,2010-07-01,Travel agencies and other reservation services,9677.56
+2010,August,2010-08-01,Travel agencies and other reservation services,10145.21
+2010,September,2010-09-01,Travel agencies and other reservation services,9622.25
+2010,October,2010-10-01,Travel agencies and other reservation services,13058.92
+2010,November,2010-11-01,Travel agencies and other reservation services,12661.85
+2010,December,2010-12-01,Travel agencies and other reservation services,17902.56
+2011,January,2011-01-01,Travel agencies and other reservation services,14789.15
+2011,February,2011-02-01,Travel agencies and other reservation services,14141.74
+2011,March,2011-03-01,Travel agencies and other reservation services,17613.63
+2011,April,2011-04-01,Travel agencies and other reservation services,17125.82
+2011,May,2011-05-01,Travel agencies and other reservation services,14077.13
+2011,June,2011-06-01,Travel agencies and other reservation services,13497.31
+2011,July,2011-07-01,Travel agencies and other reservation services,10339.83
+2011,August,2011-08-01,Travel agencies and other reservation services,10703.3
+2011,September,2011-09-01,Travel agencies and other reservation services,11051.64
+2011,October,2011-10-01,Travel agencies and other reservation services,15369.22
+2011,November,2011-11-01,Travel agencies and other reservation services,13925.19
+2011,December,2011-12-01,Travel agencies and other reservation services,19959.72
+2012,January,2012-01-01,Travel agencies and other reservation services,15560.54
+2012,February,2012-02-01,Travel agencies and other reservation services,15377.49
+2012,March,2012-03-01,Travel agencies and other reservation services,19560.07
+2012,April,2012-04-01,Travel agencies and other reservation services,19345.34
+2012,May,2012-05-01,Travel agencies and other reservation services,15498.74
+2012,June,2012-06-01,Travel agencies and other reservation services,15258.35
+2012,July,2012-07-01,Travel agencies and other reservation services,11099.74
+2012,August,2012-08-01,Travel agencies and other reservation services,11049.17
+2012,September,2012-09-01,Travel agencies and other reservation services,11812.73
+2012,October,2012-10-01,Travel agencies and other reservation services,15319.35
+2012,November,2012-11-01,Travel agencies and other reservation services,15171.34
+2012,December,2012-12-01,Travel agencies and other reservation services,20859.56
+2013,January,2013-01-01,Travel agencies and other reservation services,16351.86
+2013,February,2013-02-01,Travel agencies and other reservation services,16057.4
+2013,March,2013-03-01,Travel agencies and other reservation services,19570.81
+2013,April,2013-04-01,Travel agencies and other reservation services,20698.17
+2013,May,2013-05-01,Travel agencies and other reservation services,16727.62
+2013,June,2013-06-01,Travel agencies and other reservation services,16207.94
+2013,July,2013-07-01,Travel agencies and other reservation services,12328.12
+2013,August,2013-08-01,Travel agencies and other reservation services,12424.53
+2013,September,2013-09-01,Travel agencies and other reservation services,12384.34
+2013,October,2013-10-01,Travel agencies and other reservation services,16265.22
+2013,November,2013-11-01,Travel agencies and other reservation services,16257.67
+2013,December,2013-12-01,Travel agencies and other reservation services,21896.96
+2014,January,2014-01-01,Travel agencies and other reservation services,16871.86
+2014,February,2014-02-01,Travel agencies and other reservation services,17812.94
+2014,March,2014-03-01,Travel agencies and other reservation services,20920.73
+2014,April,2014-04-01,Travel agencies and other reservation services,21287.89
+2014,May,2014-05-01,Travel agencies and other reservation services,18128.46
+2014,June,2014-06-01,Travel agencies and other reservation services,17885.95
+2014,July,2014-07-01,Travel agencies and other reservation services,13668.51
+2014,August,2014-08-01,Travel agencies and other reservation services,12978.0
+2014,September,2014-09-01,Travel agencies and other reservation services,12632.34
+2014,October,2014-10-01,Travel agencies and other reservation services,17320.35
+2014,November,2014-11-01,Travel agencies and other reservation services,17499.6
+2014,December,2014-12-01,Travel agencies and other reservation services,23608.17
+2015,January,2015-01-01,Travel agencies and other reservation services,19147.4
+2015,February,2015-02-01,Travel agencies and other reservation services,18316.91
+2015,March,2015-03-01,Travel agencies and other reservation services,23391.46
+2015,April,2015-04-01,Travel agencies and other reservation services,22460.49
+2015,May,2015-05-01,Travel agencies and other reservation services,18767.77
+2015,June,2015-06-01,Travel agencies and other reservation services,18519.33
+2015,July,2015-07-01,Travel agencies and other reservation services,13575.8
+2015,August,2015-08-01,Travel agencies and other reservation services,13789.95
+2015,September,2015-09-01,Travel agencies and other reservation services,13811.47
+2015,October,2015-10-01,Travel agencies and other reservation services,18367.53
+2015,November,2015-11-01,Travel agencies and other reservation services,19501.63
+2015,December,2015-12-01,Travel agencies and other reservation services,24924.94
+2016,January,2016-01-01,Travel agencies and other reservation services,19562.72
+2016,February,2016-02-01,Travel agencies and other reservation services,18466.89
+2016,March,2016-03-01,Travel agencies and other reservation services,23972.82
+2016,April,2016-04-01,Travel agencies and other reservation services,24439.23
+2016,May,2016-05-01,Travel agencies and other reservation services,19301.43
+2016,June,2016-06-01,Travel agencies and other reservation services,20523.79
+2016,July,2016-07-01,Travel agencies and other reservation services,14707.05
+2016,August,2016-08-01,Travel agencies and other reservation services,15351.49
+2016,September,2016-09-01,Travel agencies and other reservation services,14807.55
+2016,October,2016-10-01,Travel agencies and other reservation services,19728.92
+2016,November,2016-11-01,Travel agencies and other reservation services,19654.42
+2016,December,2016-12-01,Travel agencies and other reservation services,26607.36
+2017,January,2017-01-01,Travel agencies and other reservation services,21153.9
+2017,February,2017-02-01,Travel agencies and other reservation services,18716.73
+2017,March,2017-03-01,Travel agencies and other reservation services,23635.85
+2017,April,2017-04-01,Travel agencies and other reservation services,24736.01
+2017,May,2017-05-01,Travel agencies and other reservation services,20125.38
+2017,June,2017-06-01,Travel agencies and other reservation services,20533.09
+2017,July,2017-07-01,Travel agencies and other reservation services,15301.59
+2017,August,2017-08-01,Travel agencies and other reservation services,14913.54
+2017,September,2017-09-01,Travel agencies and other reservation services,15548.7
+2017,October,2017-10-01,Travel agencies and other reservation services,20738.33
+2017,November,2017-11-01,Travel agencies and other reservation services,20227.69
+2017,December,2017-12-01,Travel agencies and other reservation services,27941.72
+2018,January,2018-01-01,Travel agencies and other reservation services,21787.32
+2018,February,2018-02-01,Travel agencies and other reservation services,21246.54
+2018,March,2018-03-01,Travel agencies and other reservation services,27578.71
+2018,April,2018-04-01,Travel agencies and other reservation services,27102.84
+2018,May,2018-05-01,Travel agencies and other reservation services,21611.43
+2018,June,2018-06-01,Travel agencies and other reservation services,22565.5
+2018,July,2018-07-01,Travel agencies and other reservation services,15016.21
+2018,August,2018-08-01,Travel agencies and other reservation services,15518.59
+2018,September,2018-09-01,Travel agencies and other reservation services,15630.72
+2018,October,2018-10-01,Travel agencies and other reservation services,21375.05
+2018,November,2018-11-01,Travel agencies and other reservation services,21445.49
+2018,December,2018-12-01,Travel agencies and other reservation services,27855.0
+2019,January,2019-01-01,Travel agencies and other reservation services,22275.72
+2019,February,2019-02-01,Travel agencies and other reservation services,22361.33
+2019,March,2019-03-01,Travel agencies and other reservation services,30807.96
+2019,April,2019-04-01,Travel agencies and other reservation services,30243.56
+2019,May,2019-05-01,Travel agencies and other reservation services,22670.59
+2019,June,2019-06-01,Travel agencies and other reservation services,22703.76
+2019,July,2019-07-01,Travel agencies and other reservation services,16622.07
+2019,August,2019-08-01,Travel agencies and other reservation services,16230.11
+2019,September,2019-09-01,Travel agencies and other reservation services,17155.23
+2019,October,2019-10-01,Travel agencies and other reservation services,22266.98
+2019,November,2019-11-01,Travel agencies and other reservation services,22895.7
+2019,December,2019-12-01,Travel agencies and other reservation services,29500.45
+2020,January,2020-01-01,Travel agencies and other reservation services,23295.3
+2020,February,2020-02-01,Travel agencies and other reservation services,23946.57
+2020,March,2020-03-01,Travel agencies and other reservation services,4303.96
+2020,April,2020-04-01,Travel agencies and other reservation services,4310.51
+2020,May,2020-05-01,Travel agencies and other reservation services,3270.84
+2020,June,2020-06-01,Travel agencies and other reservation services,3493.08
+2020,July,2020-07-01,Travel agencies and other reservation services,2492.99
+2020,August,2020-08-01,Travel agencies and other reservation services,2602.81
+2020,September,2020-09-01,Travel agencies and other reservation services,2553.5
+2020,October,2020-10-01,Travel agencies and other reservation services,3265.12
+2020,November,2020-11-01,Travel agencies and other reservation services,3373.45
+2020,December,2020-12-01,Travel agencies and other reservation services,4648.16
+2021,January,2021-01-01,Travel agencies and other reservation services,1472.38
+2021,February,2021-02-01,Travel agencies and other reservation services,1439.68
+2021,March,2021-03-01,Travel agencies and other reservation services,1890.3
+2021,April,2021-04-01,Travel agencies and other reservation services,1861.87
+2021,May,2021-05-01,Travel agencies and other reservation services,1434.66
+2021,June,2021-06-01,Travel agencies and other reservation services,1478.33
+2021,July,2021-07-01,Travel agencies and other reservation services,1147.25
+2021,August,2021-08-01,Travel agencies and other reservation services,1148.12
+2021,September,2021-09-01,Travel agencies and other reservation services,1044.4
+2021,October,2021-10-01,Travel agencies and other reservation services,1405.61
+2021,November,2021-11-01,Travel agencies and other reservation services,1510.2
+2021,December,2021-12-01,Travel agencies and other reservation services,1889.86
+2022,January,2022-01-01,Travel agencies and other reservation services,11000.51
+2022,February,2022-02-01,Travel agencies and other reservation services,11287.92
+2022,March,2022-03-01,Travel agencies and other reservation services,14499.26
+2022,April,2022-04-01,Travel agencies and other reservation services,14274.76
+2022,May,2022-05-01,Travel agencies and other reservation services,11231.43
+2022,June,2022-06-01,Travel agencies and other reservation services,11223.31
+2022,July,2022-07-01,Travel agencies and other reservation services,8407.65
+2022,August,2022-08-01,Travel agencies and other reservation services,8364.57
+2022,September,2022-09-01,Travel agencies and other reservation services,9179.31
+2022,October,2022-10-01,Travel agencies and other reservation services,11557.24
+2022,November,2022-11-01,Travel agencies and other reservation services,11759.73
+2022,December,2022-12-01,Travel agencies and other reservation services,15237.35
+2023,January,2023-01-01,Travel agencies and other reservation services,31020.05
+2023,February,2023-02-01,Travel agencies and other reservation services,30526.31
+2023,March,2023-03-01,Travel agencies and other reservation services,35890.68
+2023,April,2023-04-01,Travel agencies and other reservation services,37380.62
+2023,May,2023-05-01,Travel agencies and other reservation services,29499.65
+2023,June,2023-06-01,Travel agencies and other reservation services,29088.67
+2023,July,2023-07-01,Travel agencies and other reservation services,22556.57
+2023,August,2023-08-01,Travel agencies and other reservation services,24325.49
+2023,September,2023-09-01,Travel agencies and other reservation services,23364.36
+2023,October,2023-10-01,Travel agencies and other reservation services,32401.81
+2023,November,2023-11-01,Travel agencies and other reservation services,31578.68
+2023,December,2023-12-01,Travel agencies and other reservation services,43100.65
+2024,January,2024-01-01,Travel agencies and other reservation services,34059.22
+2024,February,2024-02-01,Travel agencies and other reservation services,35555.54
+2024,March,2024-03-01,Travel agencies and other reservation services,44713.21
+2024,April,2024-04-01,Travel agencies and other reservation services,42999.67
+2024,May,2024-05-01,Travel agencies and other reservation services,35592.91
+2024,June,2024-06-01,Travel agencies and other reservation services,35599.89
+2024,July,2024-07-01,Travel agencies and other reservation services,25821.14
+2024,August,2024-08-01,Travel agencies and other reservation services,25369.66
+2024,September,2024-09-01,Travel agencies and other reservation services,25321.34
+2024,October,2024-10-01,Travel agencies and other reservation services,35096.15
+2024,November,2024-11-01,Travel agencies and other reservation services,35348.72
+2024,December,2024-12-01,Travel agencies and other reservation services,46133.58
+2025,January,2025-01-01,Travel agencies and other reservation services,35405.04
+2025,February,2025-02-01,Travel agencies and other reservation services,35982.33
+2025,March,2025-03-01,Travel agencies and other reservation services,45041.14
+2025,April,2025-04-01,Travel agencies and other reservation services,46279.8
+2025,May,2025-05-01,Travel agencies and other reservation services,36732.09
+2025,June,2025-06-01,Travel agencies and other reservation services,34314.15
+2025,July,2025-07-01,Travel agencies and other reservation services,27872.71
+2025,August,2025-08-01,Travel agencies and other reservation services,26109.97
+2025,September,2025-09-01,Travel agencies and other reservation services,27364.31
+2025,October,2025-10-01,Travel agencies and other reservation services,35448.98
+2025,November,2025-11-01,Travel agencies and other reservation services,34939.41
+2025,December,2025-12-01,Travel agencies and other reservation services,45168.71
+2000,January,2000-01-01,Entertainment and recreation services,4184.55
+2000,February,2000-02-01,Entertainment and recreation services,4009.43
+2000,March,2000-03-01,Entertainment and recreation services,5410.33
+2000,April,2000-04-01,Entertainment and recreation services,5497.0
+2000,May,2000-05-01,Entertainment and recreation services,4105.64
+2000,June,2000-06-01,Entertainment and recreation services,4244.31
+2000,July,2000-07-01,Entertainment and recreation services,3086.0
+2000,August,2000-08-01,Entertainment and recreation services,3095.17
+2000,September,2000-09-01,Entertainment and recreation services,3227.95
+2000,October,2000-10-01,Entertainment and recreation services,4201.34
+2000,November,2000-11-01,Entertainment and recreation services,4425.72
+2000,December,2000-12-01,Entertainment and recreation services,5596.22
+2001,January,2001-01-01,Entertainment and recreation services,6176.46
+2001,February,2001-02-01,Entertainment and recreation services,6014.2
+2001,March,2001-03-01,Entertainment and recreation services,7674.8
+2001,April,2001-04-01,Entertainment and recreation services,7395.29
+2001,May,2001-05-01,Entertainment and recreation services,5987.76
+2001,June,2001-06-01,Entertainment and recreation services,5975.9
+2001,July,2001-07-01,Entertainment and recreation services,4384.7
+2001,August,2001-08-01,Entertainment and recreation services,4586.84
+2001,September,2001-09-01,Entertainment and recreation services,4585.24
+2001,October,2001-10-01,Entertainment and recreation services,6103.46
+2001,November,2001-11-01,Entertainment and recreation services,6273.18
+2001,December,2001-12-01,Entertainment and recreation services,8447.51
+2002,January,2002-01-01,Entertainment and recreation services,7958.57
+2002,February,2002-02-01,Entertainment and recreation services,8139.19
+2002,March,2002-03-01,Entertainment and recreation services,9873.16
+2002,April,2002-04-01,Entertainment and recreation services,10068.44
+2002,May,2002-05-01,Entertainment and recreation services,7904.29
+2002,June,2002-06-01,Entertainment and recreation services,8440.32
+2002,July,2002-07-01,Entertainment and recreation services,6102.7
+2002,August,2002-08-01,Entertainment and recreation services,5997.35
+2002,September,2002-09-01,Entertainment and recreation services,6253.0
+2002,October,2002-10-01,Entertainment and recreation services,7524.97
+2002,November,2002-11-01,Entertainment and recreation services,7562.76
+2002,December,2002-12-01,Entertainment and recreation services,11125.74
+2003,January,2003-01-01,Entertainment and recreation services,9660.62
+2003,February,2003-02-01,Entertainment and recreation services,9715.58
+2003,March,2003-03-01,Entertainment and recreation services,11574.26
+2003,April,2003-04-01,Entertainment and recreation services,12045.51
+2003,May,2003-05-01,Entertainment and recreation services,10222.73
+2003,June,2003-06-01,Entertainment and recreation services,9881.57
+2003,July,2003-07-01,Entertainment and recreation services,7269.17
+2003,August,2003-08-01,Entertainment and recreation services,7137.09
+2003,September,2003-09-01,Entertainment and recreation services,7146.74
+2003,October,2003-10-01,Entertainment and recreation services,9027.17
+2003,November,2003-11-01,Entertainment and recreation services,9717.66
+2003,December,2003-12-01,Entertainment and recreation services,13348.43
+2004,January,2004-01-01,Entertainment and recreation services,11259.09
+2004,February,2004-02-01,Entertainment and recreation services,11583.2
+2004,March,2004-03-01,Entertainment and recreation services,14259.17
+2004,April,2004-04-01,Entertainment and recreation services,14344.31
+2004,May,2004-05-01,Entertainment and recreation services,11836.66
+2004,June,2004-06-01,Entertainment and recreation services,11078.71
+2004,July,2004-07-01,Entertainment and recreation services,9026.61
+2004,August,2004-08-01,Entertainment and recreation services,9063.72
+2004,September,2004-09-01,Entertainment and recreation services,8796.5
+2004,October,2004-10-01,Entertainment and recreation services,10938.21
+2004,November,2004-11-01,Entertainment and recreation services,11464.44
+2004,December,2004-12-01,Entertainment and recreation services,16543.98
+2005,January,2005-01-01,Entertainment and recreation services,12400.99
+2005,February,2005-02-01,Entertainment and recreation services,13387.41
+2005,March,2005-03-01,Entertainment and recreation services,16311.93
+2005,April,2005-04-01,Entertainment and recreation services,17318.74
+2005,May,2005-05-01,Entertainment and recreation services,13254.46
+2005,June,2005-06-01,Entertainment and recreation services,13692.4
+2005,July,2005-07-01,Entertainment and recreation services,10318.46
+2005,August,2005-08-01,Entertainment and recreation services,10705.27
+2005,September,2005-09-01,Entertainment and recreation services,10084.57
+2005,October,2005-10-01,Entertainment and recreation services,13681.07
+2005,November,2005-11-01,Entertainment and recreation services,12925.74
+2005,December,2005-12-01,Entertainment and recreation services,18915.64
+2006,January,2006-01-01,Entertainment and recreation services,15173.03
+2006,February,2006-02-01,Entertainment and recreation services,15266.08
+2006,March,2006-03-01,Entertainment and recreation services,19396.16
+2006,April,2006-04-01,Entertainment and recreation services,18499.09
+2006,May,2006-05-01,Entertainment and recreation services,15633.86
+2006,June,2006-06-01,Entertainment and recreation services,15977.96
+2006,July,2006-07-01,Entertainment and recreation services,11747.81
+2006,August,2006-08-01,Entertainment and recreation services,11090.37
+2006,September,2006-09-01,Entertainment and recreation services,11602.22
+2006,October,2006-10-01,Entertainment and recreation services,15872.94
+2006,November,2006-11-01,Entertainment and recreation services,14652.49
+2006,December,2006-12-01,Entertainment and recreation services,20285.97
+2007,January,2007-01-01,Entertainment and recreation services,17346.42
+2007,February,2007-02-01,Entertainment and recreation services,17038.91
+2007,March,2007-03-01,Entertainment and recreation services,21388.57
+2007,April,2007-04-01,Entertainment and recreation services,22306.04
+2007,May,2007-05-01,Entertainment and recreation services,17139.54
+2007,June,2007-06-01,Entertainment and recreation services,17235.55
+2007,July,2007-07-01,Entertainment and recreation services,13707.35
+2007,August,2007-08-01,Entertainment and recreation services,12595.16
+2007,September,2007-09-01,Entertainment and recreation services,12373.04
+2007,October,2007-10-01,Entertainment and recreation services,17118.88
+2007,November,2007-11-01,Entertainment and recreation services,17124.55
+2007,December,2007-12-01,Entertainment and recreation services,22457.09
+2008,January,2008-01-01,Entertainment and recreation services,17745.43
+2008,February,2008-02-01,Entertainment and recreation services,19581.59
+2008,March,2008-03-01,Entertainment and recreation services,23115.21
+2008,April,2008-04-01,Entertainment and recreation services,22387.89
+2008,May,2008-05-01,Entertainment and recreation services,18815.8
+2008,June,2008-06-01,Entertainment and recreation services,18252.65
+2008,July,2008-07-01,Entertainment and recreation services,13630.26
+2008,August,2008-08-01,Entertainment and recreation services,13966.13
+2008,September,2008-09-01,Entertainment and recreation services,13202.16
+2008,October,2008-10-01,Entertainment and recreation services,18506.34
+2008,November,2008-11-01,Entertainment and recreation services,19363.55
+2008,December,2008-12-01,Entertainment and recreation services,25067.77
+2009,January,2009-01-01,Entertainment and recreation services,20465.84
+2009,February,2009-02-01,Entertainment and recreation services,20384.55
+2009,March,2009-03-01,Entertainment and recreation services,25555.8
+2009,April,2009-04-01,Entertainment and recreation services,25677.19
+2009,May,2009-05-01,Entertainment and recreation services,20464.85
+2009,June,2009-06-01,Entertainment and recreation services,21268.47
+2009,July,2009-07-01,Entertainment and recreation services,14717.37
+2009,August,2009-08-01,Entertainment and recreation services,15926.06
+2009,September,2009-09-01,Entertainment and recreation services,15347.76
+2009,October,2009-10-01,Entertainment and recreation services,20933.54
+2009,November,2009-11-01,Entertainment and recreation services,19999.62
+2009,December,2009-12-01,Entertainment and recreation services,29058.1
+2010,January,2010-01-01,Entertainment and recreation services,23300.16
+2010,February,2010-02-01,Entertainment and recreation services,23107.41
+2010,March,2010-03-01,Entertainment and recreation services,26800.17
+2010,April,2010-04-01,Entertainment and recreation services,28774.37
+2010,May,2010-05-01,Entertainment and recreation services,22733.62
+2010,June,2010-06-01,Entertainment and recreation services,21379.15
+2010,July,2010-07-01,Entertainment and recreation services,16833.33
+2010,August,2010-08-01,Entertainment and recreation services,17029.84
+2010,September,2010-09-01,Entertainment and recreation services,17126.64
+2010,October,2010-10-01,Entertainment and recreation services,22580.26
+2010,November,2010-11-01,Entertainment and recreation services,22657.06
+2010,December,2010-12-01,Entertainment and recreation services,31662.59
+2011,January,2011-01-01,Entertainment and recreation services,25799.22
+2011,February,2011-02-01,Entertainment and recreation services,22743.65
+2011,March,2011-03-01,Entertainment and recreation services,30808.74
+2011,April,2011-04-01,Entertainment and recreation services,30951.31
+2011,May,2011-05-01,Entertainment and recreation services,23575.99
+2011,June,2011-06-01,Entertainment and recreation services,24954.27
+2011,July,2011-07-01,Entertainment and recreation services,19362.14
+2011,August,2011-08-01,Entertainment and recreation services,18054.62
+2011,September,2011-09-01,Entertainment and recreation services,18851.32
+2011,October,2011-10-01,Entertainment and recreation services,24200.29
+2011,November,2011-11-01,Entertainment and recreation services,24382.37
+2011,December,2011-12-01,Entertainment and recreation services,35082.27
+2012,January,2012-01-01,Entertainment and recreation services,25988.76
+2012,February,2012-02-01,Entertainment and recreation services,26785.11
+2012,March,2012-03-01,Entertainment and recreation services,31169.64
+2012,April,2012-04-01,Entertainment and recreation services,34868.47
+2012,May,2012-05-01,Entertainment and recreation services,26896.41
+2012,June,2012-06-01,Entertainment and recreation services,26274.13
+2012,July,2012-07-01,Entertainment and recreation services,20156.2
+2012,August,2012-08-01,Entertainment and recreation services,18976.05
+2012,September,2012-09-01,Entertainment and recreation services,20517.0
+2012,October,2012-10-01,Entertainment and recreation services,26162.0
+2012,November,2012-11-01,Entertainment and recreation services,26257.04
+2012,December,2012-12-01,Entertainment and recreation services,35139.29
+2013,January,2013-01-01,Entertainment and recreation services,27678.31
+2013,February,2013-02-01,Entertainment and recreation services,28756.05
+2013,March,2013-03-01,Entertainment and recreation services,35481.58
+2013,April,2013-04-01,Entertainment and recreation services,35899.72
+2013,May,2013-05-01,Entertainment and recreation services,28161.57
+2013,June,2013-06-01,Entertainment and recreation services,28602.69
+2013,July,2013-07-01,Entertainment and recreation services,20861.29
+2013,August,2013-08-01,Entertainment and recreation services,22539.96
+2013,September,2013-09-01,Entertainment and recreation services,20133.0
+2013,October,2013-10-01,Entertainment and recreation services,29234.59
+2013,November,2013-11-01,Entertainment and recreation services,29324.98
+2013,December,2013-12-01,Entertainment and recreation services,37055.98
+2014,January,2014-01-01,Entertainment and recreation services,31542.83
+2014,February,2014-02-01,Entertainment and recreation services,30448.5
+2014,March,2014-03-01,Entertainment and recreation services,38033.63
+2014,April,2014-04-01,Entertainment and recreation services,36987.99
+2014,May,2014-05-01,Entertainment and recreation services,29372.86
+2014,June,2014-06-01,Entertainment and recreation services,29379.8
+2014,July,2014-07-01,Entertainment and recreation services,22433.94
+2014,August,2014-08-01,Entertainment and recreation services,23106.26
+2014,September,2014-09-01,Entertainment and recreation services,22294.77
+2014,October,2014-10-01,Entertainment and recreation services,28757.12
+2014,November,2014-11-01,Entertainment and recreation services,30296.78
+2014,December,2014-12-01,Entertainment and recreation services,41016.46
+2015,January,2015-01-01,Entertainment and recreation services,33216.34
+2015,February,2015-02-01,Entertainment and recreation services,33305.11
+2015,March,2015-03-01,Entertainment and recreation services,40389.7
+2015,April,2015-04-01,Entertainment and recreation services,39585.8
+2015,May,2015-05-01,Entertainment and recreation services,31728.06
+2015,June,2015-06-01,Entertainment and recreation services,30978.21
+2015,July,2015-07-01,Entertainment and recreation services,24606.08
+2015,August,2015-08-01,Entertainment and recreation services,24371.24
+2015,September,2015-09-01,Entertainment and recreation services,24109.91
+2015,October,2015-10-01,Entertainment and recreation services,29688.02
+2015,November,2015-11-01,Entertainment and recreation services,31357.54
+2015,December,2015-12-01,Entertainment and recreation services,45457.11
+2016,January,2016-01-01,Entertainment and recreation services,33080.41
+2016,February,2016-02-01,Entertainment and recreation services,34118.55
+2016,March,2016-03-01,Entertainment and recreation services,40431.51
+2016,April,2016-04-01,Entertainment and recreation services,44012.82
+2016,May,2016-05-01,Entertainment and recreation services,33607.57
+2016,June,2016-06-01,Entertainment and recreation services,34047.11
+2016,July,2016-07-01,Entertainment and recreation services,27081.38
+2016,August,2016-08-01,Entertainment and recreation services,26466.72
+2016,September,2016-09-01,Entertainment and recreation services,25082.24
+2016,October,2016-10-01,Entertainment and recreation services,33152.72
+2016,November,2016-11-01,Entertainment and recreation services,33423.77
+2016,December,2016-12-01,Entertainment and recreation services,46264.15
+2017,January,2017-01-01,Entertainment and recreation services,35038.01
+2017,February,2017-02-01,Entertainment and recreation services,34732.2
+2017,March,2017-03-01,Entertainment and recreation services,45870.08
+2017,April,2017-04-01,Entertainment and recreation services,43785.67
+2017,May,2017-05-01,Entertainment and recreation services,37573.81
+2017,June,2017-06-01,Entertainment and recreation services,35244.65
+2017,July,2017-07-01,Entertainment and recreation services,27773.65
+2017,August,2017-08-01,Entertainment and recreation services,26644.31
+2017,September,2017-09-01,Entertainment and recreation services,27123.29
+2017,October,2017-10-01,Entertainment and recreation services,34384.89
+2017,November,2017-11-01,Entertainment and recreation services,34248.71
+2017,December,2017-12-01,Entertainment and recreation services,48105.51
+2018,January,2018-01-01,Entertainment and recreation services,39293.97
+2018,February,2018-02-01,Entertainment and recreation services,38208.3
+2018,March,2018-03-01,Entertainment and recreation services,45861.83
+2018,April,2018-04-01,Entertainment and recreation services,45756.12
+2018,May,2018-05-01,Entertainment and recreation services,36528.33
+2018,June,2018-06-01,Entertainment and recreation services,36138.52
+2018,July,2018-07-01,Entertainment and recreation services,28715.67
+2018,August,2018-08-01,Entertainment and recreation services,29587.68
+2018,September,2018-09-01,Entertainment and recreation services,28610.14
+2018,October,2018-10-01,Entertainment and recreation services,35574.34
+2018,November,2018-11-01,Entertainment and recreation services,37943.81
+2018,December,2018-12-01,Entertainment and recreation services,51267.37
+2019,January,2019-01-01,Entertainment and recreation services,41090.77
+2019,February,2019-02-01,Entertainment and recreation services,36969.86
+2019,March,2019-03-01,Entertainment and recreation services,47758.42
+2019,April,2019-04-01,Entertainment and recreation services,50797.85
+2019,May,2019-05-01,Entertainment and recreation services,39181.73
+2019,June,2019-06-01,Entertainment and recreation services,39313.17
+2019,July,2019-07-01,Entertainment and recreation services,29094.55
+2019,August,2019-08-01,Entertainment and recreation services,29281.88
+2019,September,2019-09-01,Entertainment and recreation services,29671.28
+2019,October,2019-10-01,Entertainment and recreation services,37721.01
+2019,November,2019-11-01,Entertainment and recreation services,39678.21
+2019,December,2019-12-01,Entertainment and recreation services,50041.05
+2020,January,2020-01-01,Entertainment and recreation services,43116.61
+2020,February,2020-02-01,Entertainment and recreation services,42924.96
+2020,March,2020-03-01,Entertainment and recreation services,7483.32
+2020,April,2020-04-01,Entertainment and recreation services,7619.1
+2020,May,2020-05-01,Entertainment and recreation services,5985.52
+2020,June,2020-06-01,Entertainment and recreation services,5903.33
+2020,July,2020-07-01,Entertainment and recreation services,4526.04
+2020,August,2020-08-01,Entertainment and recreation services,4423.06
+2020,September,2020-09-01,Entertainment and recreation services,4618.87
+2020,October,2020-10-01,Entertainment and recreation services,5888.98
+2020,November,2020-11-01,Entertainment and recreation services,6229.71
+2020,December,2020-12-01,Entertainment and recreation services,7942.37
+2021,January,2021-01-01,Entertainment and recreation services,2512.2
+2021,February,2021-02-01,Entertainment and recreation services,2507.73
+2021,March,2021-03-01,Entertainment and recreation services,3321.52
+2021,April,2021-04-01,Entertainment and recreation services,3226.17
+2021,May,2021-05-01,Entertainment and recreation services,2539.38
+2021,June,2021-06-01,Entertainment and recreation services,2593.85
+2021,July,2021-07-01,Entertainment and recreation services,1795.54
+2021,August,2021-08-01,Entertainment and recreation services,1914.23
+2021,September,2021-09-01,Entertainment and recreation services,2031.57
+2021,October,2021-10-01,Entertainment and recreation services,2565.76
+2021,November,2021-11-01,Entertainment and recreation services,2560.82
+2021,December,2021-12-01,Entertainment and recreation services,3506.81
+2022,January,2022-01-01,Entertainment and recreation services,21077.05
+2022,February,2022-02-01,Entertainment and recreation services,19295.59
+2022,March,2022-03-01,Entertainment and recreation services,24362.05
+2022,April,2022-04-01,Entertainment and recreation services,25818.81
+2022,May,2022-05-01,Entertainment and recreation services,20085.36
+2022,June,2022-06-01,Entertainment and recreation services,21333.46
+2022,July,2022-07-01,Entertainment and recreation services,15248.62
+2022,August,2022-08-01,Entertainment and recreation services,14500.76
+2022,September,2022-09-01,Entertainment and recreation services,14808.57
+2022,October,2022-10-01,Entertainment and recreation services,18832.4
+2022,November,2022-11-01,Entertainment and recreation services,20381.39
+2022,December,2022-12-01,Entertainment and recreation services,27552.91
+2023,January,2023-01-01,Entertainment and recreation services,52528.39
+2023,February,2023-02-01,Entertainment and recreation services,54927.99
+2023,March,2023-03-01,Entertainment and recreation services,68898.69
+2023,April,2023-04-01,Entertainment and recreation services,66167.42
+2023,May,2023-05-01,Entertainment and recreation services,49798.56
+2023,June,2023-06-01,Entertainment and recreation services,54191.2
+2023,July,2023-07-01,Entertainment and recreation services,40569.27
+2023,August,2023-08-01,Entertainment and recreation services,40274.81
+2023,September,2023-09-01,Entertainment and recreation services,41079.39
+2023,October,2023-10-01,Entertainment and recreation services,51346.63
+2023,November,2023-11-01,Entertainment and recreation services,56412.23
+2023,December,2023-12-01,Entertainment and recreation services,69760.56
+2024,January,2024-01-01,Entertainment and recreation services,61561.64
+2024,February,2024-02-01,Entertainment and recreation services,57160.58
+2024,March,2024-03-01,Entertainment and recreation services,73160.07
+2024,April,2024-04-01,Entertainment and recreation services,78684.12
+2024,May,2024-05-01,Entertainment and recreation services,59737.1
+2024,June,2024-06-01,Entertainment and recreation services,61725.46
+2024,July,2024-07-01,Entertainment and recreation services,45477.26
+2024,August,2024-08-01,Entertainment and recreation services,45014.08
+2024,September,2024-09-01,Entertainment and recreation services,47003.85
+2024,October,2024-10-01,Entertainment and recreation services,59780.89
+2024,November,2024-11-01,Entertainment and recreation services,56991.89
+2024,December,2024-12-01,Entertainment and recreation services,79322.62
+2025,January,2025-01-01,Entertainment and recreation services,64424.73
+2025,February,2025-02-01,Entertainment and recreation services,64128.73
+2025,March,2025-03-01,Entertainment and recreation services,75496.62
+2025,April,2025-04-01,Entertainment and recreation services,77499.44
+2025,May,2025-05-01,Entertainment and recreation services,62270.72
+2025,June,2025-06-01,Entertainment and recreation services,62681.88
+2025,July,2025-07-01,Entertainment and recreation services,45570.54
+2025,August,2025-08-01,Entertainment and recreation services,46636.52
+2025,September,2025-09-01,Entertainment and recreation services,46493.58
+2025,October,2025-10-01,Entertainment and recreation services,64843.66
+2025,November,2025-11-01,Entertainment and recreation services,64915.13
+2025,December,2025-12-01,Entertainment and recreation services,85184.35
+2000,January,2000-01-01,Shopping,7060.32
+2000,February,2000-02-01,Shopping,7174.34
+2000,March,2000-03-01,Shopping,8711.66
+2000,April,2000-04-01,Shopping,8623.18
+2000,May,2000-05-01,Shopping,6942.83
+2000,June,2000-06-01,Shopping,7008.29
+2000,July,2000-07-01,Shopping,5171.24
+2000,August,2000-08-01,Shopping,5384.31
+2000,September,2000-09-01,Shopping,5475.56
+2000,October,2000-10-01,Shopping,6804.18
+2000,November,2000-11-01,Shopping,7149.73
+2000,December,2000-12-01,Shopping,9581.23
+2001,January,2001-01-01,Shopping,9780.47
+2001,February,2001-02-01,Shopping,9677.52
+2001,March,2001-03-01,Shopping,11573.88
+2001,April,2001-04-01,Shopping,11643.29
+2001,May,2001-05-01,Shopping,9689.83
+2001,June,2001-06-01,Shopping,9980.08
+2001,July,2001-07-01,Shopping,6778.65
+2001,August,2001-08-01,Shopping,7336.27
+2001,September,2001-09-01,Shopping,7520.1
+2001,October,2001-10-01,Shopping,9636.84
+2001,November,2001-11-01,Shopping,9841.08
+2001,December,2001-12-01,Shopping,12794.06
+2002,January,2002-01-01,Shopping,12197.74
+2002,February,2002-02-01,Shopping,11646.3
+2002,March,2002-03-01,Shopping,14225.78
+2002,April,2002-04-01,Shopping,15734.76
+2002,May,2002-05-01,Shopping,11879.84
+2002,June,2002-06-01,Shopping,12074.29
+2002,July,2002-07-01,Shopping,8799.31
+2002,August,2002-08-01,Shopping,8792.83
+2002,September,2002-09-01,Shopping,9133.3
+2002,October,2002-10-01,Shopping,11973.64
+2002,November,2002-11-01,Shopping,12380.39
+2002,December,2002-12-01,Shopping,16750.49
+2003,January,2003-01-01,Shopping,14854.26
+2003,February,2003-02-01,Shopping,14817.96
+2003,March,2003-03-01,Shopping,19261.3
+2003,April,2003-04-01,Shopping,17801.79
+2003,May,2003-05-01,Shopping,14688.4
+2003,June,2003-06-01,Shopping,15212.59
+2003,July,2003-07-01,Shopping,11453.09
+2003,August,2003-08-01,Shopping,10563.83
+2003,September,2003-09-01,Shopping,10931.08
+2003,October,2003-10-01,Shopping,15312.09
+2003,November,2003-11-01,Shopping,14936.9
+2003,December,2003-12-01,Shopping,19978.42
+2004,January,2004-01-01,Shopping,17312.53
+2004,February,2004-02-01,Shopping,17225.69
+2004,March,2004-03-01,Shopping,21971.27
+2004,April,2004-04-01,Shopping,21617.99
+2004,May,2004-05-01,Shopping,17404.07
+2004,June,2004-06-01,Shopping,17467.42
+2004,July,2004-07-01,Shopping,12803.88
+2004,August,2004-08-01,Shopping,13278.39
+2004,September,2004-09-01,Shopping,14212.4
+2004,October,2004-10-01,Shopping,16497.34
+2004,November,2004-11-01,Shopping,17595.72
+2004,December,2004-12-01,Shopping,22989.03
+2005,January,2005-01-01,Shopping,20226.95
+2005,February,2005-02-01,Shopping,19910.32
+2005,March,2005-03-01,Shopping,25421.22
+2005,April,2005-04-01,Shopping,25729.64
+2005,May,2005-05-01,Shopping,19997.32
+2005,June,2005-06-01,Shopping,20557.79
+2005,July,2005-07-01,Shopping,13863.17
+2005,August,2005-08-01,Shopping,15623.41
+2005,September,2005-09-01,Shopping,15079.7
+2005,October,2005-10-01,Shopping,20525.45
+2005,November,2005-11-01,Shopping,19154.92
+2005,December,2005-12-01,Shopping,26172.47
+2006,January,2006-01-01,Shopping,22664.77
+2006,February,2006-02-01,Shopping,22554.44
+2006,March,2006-03-01,Shopping,28447.01
+2006,April,2006-04-01,Shopping,29125.21
+2006,May,2006-05-01,Shopping,21370.96
+2006,June,2006-06-01,Shopping,23225.23
+2006,July,2006-07-01,Shopping,16928.69
+2006,August,2006-08-01,Shopping,16821.01
+2006,September,2006-09-01,Shopping,16177.54
+2006,October,2006-10-01,Shopping,22906.53
+2006,November,2006-11-01,Shopping,20931.67
+2006,December,2006-12-01,Shopping,31056.65
+2007,January,2007-01-01,Shopping,24294.8
+2007,February,2007-02-01,Shopping,25474.07
+2007,March,2007-03-01,Shopping,31677.94
+2007,April,2007-04-01,Shopping,32907.04
+2007,May,2007-05-01,Shopping,25296.96
+2007,June,2007-06-01,Shopping,24903.65
+2007,July,2007-07-01,Shopping,18785.06
+2007,August,2007-08-01,Shopping,19803.36
+2007,September,2007-09-01,Shopping,19381.85
+2007,October,2007-10-01,Shopping,25139.04
+2007,November,2007-11-01,Shopping,25252.87
+2007,December,2007-12-01,Shopping,32720.66
+2008,January,2008-01-01,Shopping,27671.75
+2008,February,2008-02-01,Shopping,25908.88
+2008,March,2008-03-01,Shopping,34962.36
+2008,April,2008-04-01,Shopping,34323.14
+2008,May,2008-05-01,Shopping,29311.68
+2008,June,2008-06-01,Shopping,26450.21
+2008,July,2008-07-01,Shopping,20451.54
+2008,August,2008-08-01,Shopping,21621.47
+2008,September,2008-09-01,Shopping,21247.96
+2008,October,2008-10-01,Shopping,26781.67
+2008,November,2008-11-01,Shopping,27536.76
+2008,December,2008-12-01,Shopping,36928.72
+2009,January,2009-01-01,Shopping,30804.49
+2009,February,2009-02-01,Shopping,29905.86
+2009,March,2009-03-01,Shopping,38080.33
+2009,April,2009-04-01,Shopping,36352.11
+2009,May,2009-05-01,Shopping,30669.94
+2009,June,2009-06-01,Shopping,30958.51
+2009,July,2009-07-01,Shopping,22753.28
+2009,August,2009-08-01,Shopping,21799.58
+2009,September,2009-09-01,Shopping,23588.99
+2009,October,2009-10-01,Shopping,30880.16
+2009,November,2009-11-01,Shopping,29880.81
+2009,December,2009-12-01,Shopping,40890.12
+2010,January,2010-01-01,Shopping,31376.34
+2010,February,2010-02-01,Shopping,31844.79
+2010,March,2010-03-01,Shopping,40406.75
+2010,April,2010-04-01,Shopping,42582.89
+2010,May,2010-05-01,Shopping,32225.16
+2010,June,2010-06-01,Shopping,33486.54
+2010,July,2010-07-01,Shopping,24243.68
+2010,August,2010-08-01,Shopping,24824.92
+2010,September,2010-09-01,Shopping,24537.1
+2010,October,2010-10-01,Shopping,33716.04
+2010,November,2010-11-01,Shopping,32328.35
+2010,December,2010-12-01,Shopping,42262.44
+2011,January,2011-01-01,Shopping,34574.53
+2011,February,2011-02-01,Shopping,35494.39
+2011,March,2011-03-01,Shopping,43397.91
+2011,April,2011-04-01,Shopping,45642.28
+2011,May,2011-05-01,Shopping,35565.93
+2011,June,2011-06-01,Shopping,38639.49
+2011,July,2011-07-01,Shopping,25642.17
+2011,August,2011-08-01,Shopping,27217.71
+2011,September,2011-09-01,Shopping,26137.03
+2011,October,2011-10-01,Shopping,35536.03
+2011,November,2011-11-01,Shopping,36222.96
+2011,December,2011-12-01,Shopping,45297.43
+2012,January,2012-01-01,Shopping,38115.01
+2012,February,2012-02-01,Shopping,40006.65
+2012,March,2012-03-01,Shopping,46664.12
+2012,April,2012-04-01,Shopping,47676.38
+2012,May,2012-05-01,Shopping,39009.8
+2012,June,2012-06-01,Shopping,37659.97
+2012,July,2012-07-01,Shopping,27889.88
+2012,August,2012-08-01,Shopping,26446.72
+2012,September,2012-09-01,Shopping,28930.42
+2012,October,2012-10-01,Shopping,37717.63
+2012,November,2012-11-01,Shopping,36696.34
+2012,December,2012-12-01,Shopping,51286.31
+2013,January,2013-01-01,Shopping,40092.83
+2013,February,2013-02-01,Shopping,40160.47
+2013,March,2013-03-01,Shopping,51937.02
+2013,April,2013-04-01,Shopping,48961.13
+2013,May,2013-05-01,Shopping,42089.53
+2013,June,2013-06-01,Shopping,39096.31
+2013,July,2013-07-01,Shopping,29997.07
+2013,August,2013-08-01,Shopping,32371.12
+2013,September,2013-09-01,Shopping,31640.64
+2013,October,2013-10-01,Shopping,40926.87
+2013,November,2013-11-01,Shopping,39655.97
+2013,December,2013-12-01,Shopping,54215.24
+2014,January,2014-01-01,Shopping,43480.63
+2014,February,2014-02-01,Shopping,43434.1
+2014,March,2014-03-01,Shopping,54083.73
+2014,April,2014-04-01,Shopping,54181.41
+2014,May,2014-05-01,Shopping,43106.24
+2014,June,2014-06-01,Shopping,41508.44
+2014,July,2014-07-01,Shopping,32034.74
+2014,August,2014-08-01,Shopping,33431.77
+2014,September,2014-09-01,Shopping,31203.22
+2014,October,2014-10-01,Shopping,43138.54
+2014,November,2014-11-01,Shopping,42318.3
+2014,December,2014-12-01,Shopping,58765.76
+2015,January,2015-01-01,Shopping,45082.78
+2015,February,2015-02-01,Shopping,47636.32
+2015,March,2015-03-01,Shopping,57884.78
+2015,April,2015-04-01,Shopping,54774.35
+2015,May,2015-05-01,Shopping,46533.13
+2015,June,2015-06-01,Shopping,44554.54
+2015,July,2015-07-01,Shopping,33618.76
+2015,August,2015-08-01,Shopping,34533.03
+2015,September,2015-09-01,Shopping,33706.25
+2015,October,2015-10-01,Shopping,46836.42
+2015,November,2015-11-01,Shopping,44554.73
+2015,December,2015-12-01,Shopping,60436.27
+2016,January,2016-01-01,Shopping,47244.13
+2016,February,2016-02-01,Shopping,47375.31
+2016,March,2016-03-01,Shopping,62227.89
+2016,April,2016-04-01,Shopping,61377.77
+2016,May,2016-05-01,Shopping,50665.34
+2016,June,2016-06-01,Shopping,51471.65
+2016,July,2016-07-01,Shopping,35027.18
+2016,August,2016-08-01,Shopping,36221.19
+2016,September,2016-09-01,Shopping,34869.43
+2016,October,2016-10-01,Shopping,47068.85
+2016,November,2016-11-01,Shopping,47282.14
+2016,December,2016-12-01,Shopping,62997.32
+2017,January,2017-01-01,Shopping,48689.87
+2017,February,2017-02-01,Shopping,50058.8
+2017,March,2017-03-01,Shopping,60551.57
+2017,April,2017-04-01,Shopping,64433.25
+2017,May,2017-05-01,Shopping,48892.19
+2017,June,2017-06-01,Shopping,54514.08
+2017,July,2017-07-01,Shopping,37196.71
+2017,August,2017-08-01,Shopping,37788.79
+2017,September,2017-09-01,Shopping,36242.01
+2017,October,2017-10-01,Shopping,52849.71
+2017,November,2017-11-01,Shopping,51964.96
+2017,December,2017-12-01,Shopping,68477.76
+2018,January,2018-01-01,Shopping,50213.66
+2018,February,2018-02-01,Shopping,52658.64
+2018,March,2018-03-01,Shopping,63209.32
+2018,April,2018-04-01,Shopping,68279.48
+2018,May,2018-05-01,Shopping,53598.23
+2018,June,2018-06-01,Shopping,52477.75
+2018,July,2018-07-01,Shopping,36377.41
+2018,August,2018-08-01,Shopping,38088.09
+2018,September,2018-09-01,Shopping,40055.7
+2018,October,2018-10-01,Shopping,54231.95
+2018,November,2018-11-01,Shopping,54069.14
+2018,December,2018-12-01,Shopping,67268.78
+2019,January,2019-01-01,Shopping,56593.12
+2019,February,2019-02-01,Shopping,57794.42
+2019,March,2019-03-01,Shopping,66619.34
+2019,April,2019-04-01,Shopping,70090.55
+2019,May,2019-05-01,Shopping,56546.5
+2019,June,2019-06-01,Shopping,55579.68
+2019,July,2019-07-01,Shopping,39727.01
+2019,August,2019-08-01,Shopping,41653.3
+2019,September,2019-09-01,Shopping,41651.27
+2019,October,2019-10-01,Shopping,55836.6
+2019,November,2019-11-01,Shopping,55137.66
+2019,December,2019-12-01,Shopping,74709.46
+2020,January,2020-01-01,Shopping,60512.46
+2020,February,2020-02-01,Shopping,61388.81
+2020,March,2020-03-01,Shopping,10719.88
+2020,April,2020-04-01,Shopping,10685.73
+2020,May,2020-05-01,Shopping,8678.93
+2020,June,2020-06-01,Shopping,8156.18
+2020,July,2020-07-01,Shopping,6584.11
+2020,August,2020-08-01,Shopping,6491.1
+2020,September,2020-09-01,Shopping,6498.94
+2020,October,2020-10-01,Shopping,8904.4
+2020,November,2020-11-01,Shopping,8147.9
+2020,December,2020-12-01,Shopping,10992.3
+2021,January,2021-01-01,Shopping,3605.58
+2021,February,2021-02-01,Shopping,3575.44
+2021,March,2021-03-01,Shopping,4493.08
+2021,April,2021-04-01,Shopping,4408.28
+2021,May,2021-05-01,Shopping,3647.48
+2021,June,2021-06-01,Shopping,3676.26
+2021,July,2021-07-01,Shopping,2721.1
+2021,August,2021-08-01,Shopping,2661.17
+2021,September,2021-09-01,Shopping,2512.56
+2021,October,2021-10-01,Shopping,3658.73
+2021,November,2021-11-01,Shopping,3707.28
+2021,December,2021-12-01,Shopping,4921.23
+2022,January,2022-01-01,Shopping,27697.33
+2022,February,2022-02-01,Shopping,29023.1
+2022,March,2022-03-01,Shopping,36478.09
+2022,April,2022-04-01,Shopping,37223.02
+2022,May,2022-05-01,Shopping,27700.35
+2022,June,2022-06-01,Shopping,28254.79
+2022,July,2022-07-01,Shopping,21814.36
+2022,August,2022-08-01,Shopping,21372.79
+2022,September,2022-09-01,Shopping,20620.86
+2022,October,2022-10-01,Shopping,28801.91
+2022,November,2022-11-01,Shopping,28941.91
+2022,December,2022-12-01,Shopping,38506.22
+2023,January,2023-01-01,Shopping,76241.29
+2023,February,2023-02-01,Shopping,75154.48
+2023,March,2023-03-01,Shopping,98876.73
+2023,April,2023-04-01,Shopping,92119.65
+2023,May,2023-05-01,Shopping,74407.78
+2023,June,2023-06-01,Shopping,75767.29
+2023,July,2023-07-01,Shopping,58304.66
+2023,August,2023-08-01,Shopping,54254.92
+2023,September,2023-09-01,Shopping,54573.74
+2023,October,2023-10-01,Shopping,71112.06
+2023,November,2023-11-01,Shopping,75816.62
+2023,December,2023-12-01,Shopping,98821.67
+2024,January,2024-01-01,Shopping,85373.73
+2024,February,2024-02-01,Shopping,88083.84
+2024,March,2024-03-01,Shopping,105884.79
+2024,April,2024-04-01,Shopping,108711.77
+2024,May,2024-05-01,Shopping,85594.52
+2024,June,2024-06-01,Shopping,88111.66
+2024,July,2024-07-01,Shopping,65700.93
+2024,August,2024-08-01,Shopping,63432.95
+2024,September,2024-09-01,Shopping,64449.86
+2024,October,2024-10-01,Shopping,89074.59
+2024,November,2024-11-01,Shopping,87389.42
+2024,December,2024-12-01,Shopping,111713.13
+2025,January,2025-01-01,Shopping,89243.13
+2025,February,2025-02-01,Shopping,84673.9
+2025,March,2025-03-01,Shopping,114038.09
+2025,April,2025-04-01,Shopping,112763.29
+2025,May,2025-05-01,Shopping,88282.84
+2025,June,2025-06-01,Shopping,87934.54
+2025,July,2025-07-01,Shopping,65229.64
+2025,August,2025-08-01,Shopping,66977.45
+2025,September,2025-09-01,Shopping,64911.13
+2025,October,2025-10-01,Shopping,88140.23
+2025,November,2025-11-01,Shopping,89811.1
+2025,December,2025-12-01,Shopping,116162.91
+2000,January,2000-01-01,Other services,2042.65
+2000,February,2000-02-01,Other services,2006.55
+2000,March,2000-03-01,Other services,2518.33
+2000,April,2000-04-01,Other services,2458.71
+2000,May,2000-05-01,Other services,2126.69
+2000,June,2000-06-01,Other services,2194.06
+2000,July,2000-07-01,Other services,1627.58
+2000,August,2000-08-01,Other services,1484.7
+2000,September,2000-09-01,Other services,1594.78
+2000,October,2000-10-01,Other services,2169.91
+2000,November,2000-11-01,Other services,2052.6
+2000,December,2000-12-01,Other services,2818.07
+2001,January,2001-01-01,Other services,2754.96
+2001,February,2001-02-01,Other services,2955.0
+2001,March,2001-03-01,Other services,3547.51
+2001,April,2001-04-01,Other services,3686.38
+2001,May,2001-05-01,Other services,2794.24
+2001,June,2001-06-01,Other services,2979.29
+2001,July,2001-07-01,Other services,2266.24
+2001,August,2001-08-01,Other services,2147.0
+2001,September,2001-09-01,Other services,2123.67
+2001,October,2001-10-01,Other services,2741.93
+2001,November,2001-11-01,Other services,2908.12
+2001,December,2001-12-01,Other services,3888.54
+2002,January,2002-01-01,Other services,3555.21
+2002,February,2002-02-01,Other services,3779.38
+2002,March,2002-03-01,Other services,4597.96
+2002,April,2002-04-01,Other services,4510.47
+2002,May,2002-05-01,Other services,3666.67
+2002,June,2002-06-01,Other services,3848.54
+2002,July,2002-07-01,Other services,2847.11
+2002,August,2002-08-01,Other services,2785.62
+2002,September,2002-09-01,Other services,2848.47
+2002,October,2002-10-01,Other services,3598.84
+2002,November,2002-11-01,Other services,3732.33
+2002,December,2002-12-01,Other services,5056.0
+2003,January,2003-01-01,Other services,4533.55
+2003,February,2003-02-01,Other services,4658.44
+2003,March,2003-03-01,Other services,5613.38
+2003,April,2003-04-01,Other services,5835.87
+2003,May,2003-05-01,Other services,4674.5
+2003,June,2003-06-01,Other services,4195.94
+2003,July,2003-07-01,Other services,3571.93
+2003,August,2003-08-01,Other services,3133.46
+2003,September,2003-09-01,Other services,3385.04
+2003,October,2003-10-01,Other services,4739.82
+2003,November,2003-11-01,Other services,4554.6
+2003,December,2003-12-01,Other services,5934.74
+2004,January,2004-01-01,Other services,5213.27
+2004,February,2004-02-01,Other services,5556.19
+2004,March,2004-03-01,Other services,6349.27
+2004,April,2004-04-01,Other services,6965.87
+2004,May,2004-05-01,Other services,5381.22
+2004,June,2004-06-01,Other services,5197.32
+2004,July,2004-07-01,Other services,3971.88
+2004,August,2004-08-01,Other services,3919.23
+2004,September,2004-09-01,Other services,4147.65
+2004,October,2004-10-01,Other services,5508.57
+2004,November,2004-11-01,Other services,5112.14
+2004,December,2004-12-01,Other services,7188.58
+2005,January,2005-01-01,Other services,6123.47
+2005,February,2005-02-01,Other services,6530.19
+2005,March,2005-03-01,Other services,7539.55
+2005,April,2005-04-01,Other services,8235.99
+2005,May,2005-05-01,Other services,6279.97
+2005,June,2005-06-01,Other services,6067.13
+2005,July,2005-07-01,Other services,4618.9
+2005,August,2005-08-01,Other services,4601.31
+2005,September,2005-09-01,Other services,4534.41
+2005,October,2005-10-01,Other services,6304.14
+2005,November,2005-11-01,Other services,6054.68
+2005,December,2005-12-01,Other services,7931.33
+2006,January,2006-01-01,Other services,7021.05
+2006,February,2006-02-01,Other services,6717.83
+2006,March,2006-03-01,Other services,8677.11
+2006,April,2006-04-01,Other services,8635.31
+2006,May,2006-05-01,Other services,6916.32
+2006,June,2006-06-01,Other services,7528.26
+2006,July,2006-07-01,Other services,5335.47
+2006,August,2006-08-01,Other services,5365.67
+2006,September,2006-09-01,Other services,5042.6
+2006,October,2006-10-01,Other services,6962.61
+2006,November,2006-11-01,Other services,7147.81
+2006,December,2006-12-01,Other services,9292.94
+2007,January,2007-01-01,Other services,8113.79
+2007,February,2007-02-01,Other services,7613.63
+2007,March,2007-03-01,Other services,9788.45
+2007,April,2007-04-01,Other services,9699.69
+2007,May,2007-05-01,Other services,7937.56
+2007,June,2007-06-01,Other services,7746.85
+2007,July,2007-07-01,Other services,5875.82
+2007,August,2007-08-01,Other services,5882.0
+2007,September,2007-09-01,Other services,5793.45
+2007,October,2007-10-01,Other services,8013.57
+2007,November,2007-11-01,Other services,7955.11
+2007,December,2007-12-01,Other services,10634.79
+2008,January,2008-01-01,Other services,8453.45
+2008,February,2008-02-01,Other services,8768.69
+2008,March,2008-03-01,Other services,10629.32
+2008,April,2008-04-01,Other services,10606.56
+2008,May,2008-05-01,Other services,8590.94
+2008,June,2008-06-01,Other services,8999.93
+2008,July,2008-07-01,Other services,6164.76
+2008,August,2008-08-01,Other services,6571.38
+2008,September,2008-09-01,Other services,6058.24
+2008,October,2008-10-01,Other services,8619.87
+2008,November,2008-11-01,Other services,8968.72
+2008,December,2008-12-01,Other services,11730.95
+2009,January,2009-01-01,Other services,9595.26
+2009,February,2009-02-01,Other services,9385.89
+2009,March,2009-03-01,Other services,11944.11
+2009,April,2009-04-01,Other services,11842.76
+2009,May,2009-05-01,Other services,9321.3
+2009,June,2009-06-01,Other services,9463.38
+2009,July,2009-07-01,Other services,7202.41
+2009,August,2009-08-01,Other services,6995.0
+2009,September,2009-09-01,Other services,6986.61
+2009,October,2009-10-01,Other services,9156.83
+2009,November,2009-11-01,Other services,9658.3
+2009,December,2009-12-01,Other services,13098.47
+2010,January,2010-01-01,Other services,10230.44
+2010,February,2010-02-01,Other services,10454.01
+2010,March,2010-03-01,Other services,12733.26
+2010,April,2010-04-01,Other services,12849.14
+2010,May,2010-05-01,Other services,10252.44
+2010,June,2010-06-01,Other services,10131.93
+2010,July,2010-07-01,Other services,7498.53
+2010,August,2010-08-01,Other services,8126.02
+2010,September,2010-09-01,Other services,7516.56
+2010,October,2010-10-01,Other services,9956.87
+2010,November,2010-11-01,Other services,10292.11
+2010,December,2010-12-01,Other services,13819.4
+2011,January,2011-01-01,Other services,10422.46
+2011,February,2011-02-01,Other services,11247.5
+2011,March,2011-03-01,Other services,13562.84
+2011,April,2011-04-01,Other services,13147.98
+2011,May,2011-05-01,Other services,11269.08
+2011,June,2011-06-01,Other services,11085.26
+2011,July,2011-07-01,Other services,7851.18
+2011,August,2011-08-01,Other services,8595.86
+2011,September,2011-09-01,Other services,8322.06
+2011,October,2011-10-01,Other services,10877.69
+2011,November,2011-11-01,Other services,11400.12
+2011,December,2011-12-01,Other services,14759.58
+2012,January,2012-01-01,Other services,11989.72
+2012,February,2012-02-01,Other services,11762.12
+2012,March,2012-03-01,Other services,15261.62
+2012,April,2012-04-01,Other services,15214.25
+2012,May,2012-05-01,Other services,12005.11
+2012,June,2012-06-01,Other services,11715.44
+2012,July,2012-07-01,Other services,9034.95
+2012,August,2012-08-01,Other services,8981.03
+2012,September,2012-09-01,Other services,8639.84
+2012,October,2012-10-01,Other services,11469.98
+2012,November,2012-11-01,Other services,12203.28
+2012,December,2012-12-01,Other services,14935.27
+2013,January,2013-01-01,Other services,12733.19
+2013,February,2013-02-01,Other services,12473.69
+2013,March,2013-03-01,Other services,16439.86
+2013,April,2013-04-01,Other services,15584.82
+2013,May,2013-05-01,Other services,12905.58
+2013,June,2013-06-01,Other services,12504.51
+2013,July,2013-07-01,Other services,9523.79
+2013,August,2013-08-01,Other services,9701.21
+2013,September,2013-09-01,Other services,9359.69
+2013,October,2013-10-01,Other services,13033.55
+2013,November,2013-11-01,Other services,12277.94
+2013,December,2013-12-01,Other services,17235.51
+2014,January,2014-01-01,Other services,13824.96
+2014,February,2014-02-01,Other services,13718.98
+2014,March,2014-03-01,Other services,17782.54
+2014,April,2014-04-01,Other services,16430.62
+2014,May,2014-05-01,Other services,12896.01
+2014,June,2014-06-01,Other services,13051.31
+2014,July,2014-07-01,Other services,10289.36
+2014,August,2014-08-01,Other services,10240.16
+2014,September,2014-09-01,Other services,10120.4
+2014,October,2014-10-01,Other services,12999.4
+2014,November,2014-11-01,Other services,13762.09
+2014,December,2014-12-01,Other services,17493.75
+2015,January,2015-01-01,Other services,14624.68
+2015,February,2015-02-01,Other services,15344.83
+2015,March,2015-03-01,Other services,17860.82
+2015,April,2015-04-01,Other services,17975.65
+2015,May,2015-05-01,Other services,13924.31
+2015,June,2015-06-01,Other services,13365.75
+2015,July,2015-07-01,Other services,10408.3
+2015,August,2015-08-01,Other services,10252.42
+2015,September,2015-09-01,Other services,10139.82
+2015,October,2015-10-01,Other services,14863.56
+2015,November,2015-11-01,Other services,14248.98
+2015,December,2015-12-01,Other services,19297.26
+2016,January,2016-01-01,Other services,15135.71
+2016,February,2016-02-01,Other services,15198.12
+2016,March,2016-03-01,Other services,19649.27
+2016,April,2016-04-01,Other services,19078.16
+2016,May,2016-05-01,Other services,15520.57
+2016,June,2016-06-01,Other services,15187.51
+2016,July,2016-07-01,Other services,11340.4
+2016,August,2016-08-01,Other services,10974.4
+2016,September,2016-09-01,Other services,10778.18
+2016,October,2016-10-01,Other services,15157.47
+2016,November,2016-11-01,Other services,15303.24
+2016,December,2016-12-01,Other services,19828.65
+2017,January,2017-01-01,Other services,15913.34
+2017,February,2017-02-01,Other services,15955.5
+2017,March,2017-03-01,Other services,18624.34
+2017,April,2017-04-01,Other services,19365.6
+2017,May,2017-05-01,Other services,16124.44
+2017,June,2017-06-01,Other services,16114.79
+2017,July,2017-07-01,Other services,11533.86
+2017,August,2017-08-01,Other services,12004.15
+2017,September,2017-09-01,Other services,12313.81
+2017,October,2017-10-01,Other services,16301.17
+2017,November,2017-11-01,Other services,15884.28
+2017,December,2017-12-01,Other services,21203.33
+2018,January,2018-01-01,Other services,16387.97
+2018,February,2018-02-01,Other services,16937.76
+2018,March,2018-03-01,Other services,21001.38
+2018,April,2018-04-01,Other services,21273.41
+2018,May,2018-05-01,Other services,16769.42
+2018,June,2018-06-01,Other services,17113.62
+2018,July,2018-07-01,Other services,12563.05
+2018,August,2018-08-01,Other services,12822.41
+2018,September,2018-09-01,Other services,12854.78
+2018,October,2018-10-01,Other services,16300.19
+2018,November,2018-11-01,Other services,15797.28
+2018,December,2018-12-01,Other services,23593.65
+2019,January,2019-01-01,Other services,17745.51
+2019,February,2019-02-01,Other services,16704.16
+2019,March,2019-03-01,Other services,21541.02
+2019,April,2019-04-01,Other services,22522.13
+2019,May,2019-05-01,Other services,17462.17
+2019,June,2019-06-01,Other services,17339.4
+2019,July,2019-07-01,Other services,13762.5
+2019,August,2019-08-01,Other services,12792.48
+2019,September,2019-09-01,Other services,12891.19
+2019,October,2019-10-01,Other services,17721.6
+2019,November,2019-11-01,Other services,17816.2
+2019,December,2019-12-01,Other services,24127.39
+2020,January,2020-01-01,Other services,19084.93
+2020,February,2020-02-01,Other services,18687.76
+2020,March,2020-03-01,Other services,3366.04
+2020,April,2020-04-01,Other services,3291.54
+2020,May,2020-05-01,Other services,2658.86
+2020,June,2020-06-01,Other services,2662.43
+2020,July,2020-07-01,Other services,2003.25
+2020,August,2020-08-01,Other services,2036.53
+2020,September,2020-09-01,Other services,2023.55
+2020,October,2020-10-01,Other services,2657.39
+2020,November,2020-11-01,Other services,2589.45
+2020,December,2020-12-01,Other services,3590.0
+2021,January,2021-01-01,Other services,1146.35
+2021,February,2021-02-01,Other services,1153.96
+2021,March,2021-03-01,Other services,1529.07
+2021,April,2021-04-01,Other services,1411.61
+2021,May,2021-05-01,Other services,1161.85
+2021,June,2021-06-01,Other services,1184.09
+2021,July,2021-07-01,Other services,863.01
+2021,August,2021-08-01,Other services,920.83
+2021,September,2021-09-01,Other services,850.73
+2021,October,2021-10-01,Other services,1158.47
+2021,November,2021-11-01,Other services,1119.82
+2021,December,2021-12-01,Other services,1532.54
+2022,January,2022-01-01,Other services,8935.48
+2022,February,2022-02-01,Other services,9094.43
+2022,March,2022-03-01,Other services,11192.69
+2022,April,2022-04-01,Other services,11505.34
+2022,May,2022-05-01,Other services,8843.98
+2022,June,2022-06-01,Other services,8780.86
+2022,July,2022-07-01,Other services,7191.54
+2022,August,2022-08-01,Other services,6730.61
+2022,September,2022-09-01,Other services,6508.36
+2022,October,2022-10-01,Other services,8684.52
+2022,November,2022-11-01,Other services,8618.42
+2022,December,2022-12-01,Other services,12309.9
+2023,January,2023-01-01,Other services,23833.73
+2023,February,2023-02-01,Other services,24189.22
+2023,March,2023-03-01,Other services,30064.04
+2023,April,2023-04-01,Other services,30782.44
+2023,May,2023-05-01,Other services,23485.02
+2023,June,2023-06-01,Other services,23319.6
+2023,July,2023-07-01,Other services,18194.47
+2023,August,2023-08-01,Other services,18398.69
+2023,September,2023-09-01,Other services,18253.15
+2023,October,2023-10-01,Other services,23511.98
+2023,November,2023-11-01,Other services,24586.91
+2023,December,2023-12-01,Other services,31805.19
+2024,January,2024-01-01,Other services,26763.04
+2024,February,2024-02-01,Other services,26418.5
+2024,March,2024-03-01,Other services,35312.16
+2024,April,2024-04-01,Other services,34631.36
+2024,May,2024-05-01,Other services,27681.9
+2024,June,2024-06-01,Other services,28205.73
+2024,July,2024-07-01,Other services,22111.93
+2024,August,2024-08-01,Other services,19345.72
+2024,September,2024-09-01,Other services,19939.63
+2024,October,2024-10-01,Other services,26685.85
+2024,November,2024-11-01,Other services,26494.46
+2024,December,2024-12-01,Other services,35517.82
+2025,January,2025-01-01,Other services,28094.24
+2025,February,2025-02-01,Other services,27314.4
+2025,March,2025-03-01,Other services,35792.54
+2025,April,2025-04-01,Other services,35491.32
+2025,May,2025-05-01,Other services,28758.19
+2025,June,2025-06-01,Other services,28780.9
+2025,July,2025-07-01,Other services,21646.45
+2025,August,2025-08-01,Other services,21023.64
+2025,September,2025-09-01,Other services,22614.8
+2025,October,2025-10-01,Other services,28548.47
+2025,November,2025-11-01,Other services,26765.1
+2025,December,2025-12-01,Other services,37120.41
