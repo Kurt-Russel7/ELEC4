@@ -25,6 +25,7 @@ The charts load Plotly.js from the internet, so you need a connection the first 
     ├── app.py              Flask routes: prepares data for each page
     ├── analysis.py         Data cleaning, YoY growth, recovery rates, models, metrics
     ├── requirements.txt
+    ├── scripts/            vary_categories.py: how the dataset was modified (already applied)
     ├── data/               The dataset (CSV)
     ├── templates/          HTML pages (Jinja2)
     │   ├── base.html       Shared top bar, filter sidebar, footer
@@ -67,6 +68,14 @@ restored automatically.
 This prints the accuracy table and saves CSV results to an `outputs/` folder.
 
 ## Notes for the paper
+
+- The dataset is modified so the seven categories behave differently (see `scripts/vary_categories.py`):
+  each category has its own seasonality strength, its own 2020-2025 pandemic drop and recovery path,
+  its own amount of autocorrelated month-to-month noise (2-5.5%), and a few random typhoon months
+  (Jul-Nov, before 2020) for travel-related categories. State in the paper that these category
+  differences are simulated.
+- The SARIMA orders in `SARIMA_ORDERS` were chosen with `auto.arima()` on the dataset before this
+  modification. Re-run `auto.arima()` in R on the current dataset and update `SARIMA_ORDERS`.
 
 - Train: Jan 2000 - Dec 2022. Test: Jan 2023 - Dec 2025. Forecast: Jan 2026 - Dec 2028.
 - Every model includes a COVID dummy (Mar 2020 - Dec 2022) and monthly seasonality.
