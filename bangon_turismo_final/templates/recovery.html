@@ -2,6 +2,7 @@
 {% from "_macros.html" import export_btn %}
 {% block title %}Recovery &amp; comparison{% endblock %}
 {% block heading %}Recovery Status and Category Comparison{% endblock %}
+{% block subtitle %}Which categories are back above their 2019 level, and how quickly each one bounced back.{% endblock %}
 
 {% block content %}
 <div class="kpi-grid three">
@@ -27,7 +28,6 @@
     <h2>Recovery rate, {{ year }} vs 2019</h2>
     <form class="year-pick" method="get" action="{{ url_for('recovery') }}">
       <input type="hidden" name="category" value="{{ f.category }}">
-      <input type="hidden" name="model" value="{{ f.model }}">
       <input type="hidden" name="from" value="{{ f.from }}">
       <input type="hidden" name="to" value="{{ f.to }}">
       <span class="year-pick-label" id="lbl-ry">Compare with 2019:</span>
@@ -53,7 +53,7 @@
 <section class="card panel">
   <div class="panel-head">
     <h2>Recovery speed, {{ f.from }}&ndash;{{ f.to }}</h2>
-    <span class="hint">Tick the categories you want to compare.</span>
+    <span class="hint">Click a category to show or hide its line</span>
   </div>
   <div class="cat-picks" id="cat-picks" role="group" aria-label="Categories to show">
     <div class="cat-actions">
@@ -70,8 +70,9 @@
   <p class="sub-note">Each line is indexed so that 2019 = 100.{% if f.category != 'All' %} {{ f.category }} is highlighted.{% endif %}</p>
 </section>
 
-<div class="section-title"><h2>Recovery detail</h2>{{ export_btn('export_recovery') }}</div>
-<div class="card table-card">
+<section class="card panel">
+<div class="panel-head"><div><h2>Recovery detail</h2><p class="hint">{{ year }} compared with 2019</p></div>{{ export_btn('export_recovery') }}</div>
+<div class="table-card">
   <table class="data-table">
     <thead>
       <tr><th>No</th><th>Category</th><th class="num">2019 ({{ unit }})</th><th class="num">{{ year }} ({{ unit }})</th><th class="num">Recovery rate</th><th>Status</th></tr>
@@ -79,7 +80,7 @@
     <tbody>
       {% for r in rows %}
       <tr class="{{ 'is-selected' if f.category == r.Category }}">
-        <td>{{ loop.index }}</td>
+        <td class="idx">{{ loop.index }}</td>
         <td>{{ r.Category }}</td>
         <td class="num">{{ r.Baseline|num }}</td>
         <td class="num">{{ r.Current|num }}</td>
@@ -90,6 +91,7 @@
     </tbody>
   </table>
 </div>
+</section>
 {% endblock %}
 
 {% block scripts %}

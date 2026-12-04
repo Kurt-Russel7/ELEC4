@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% from "_macros.html" import export_btn %}
+{% block title %}Overview{% endblock %}
+{% block heading %}Inbound Tourism Recovery Performance{% endblock %}
+{% block subtitle %}How inbound tourism spending has recovered since the pandemic, across all seven tourism product categories.{% endblock %}
+
+{% block content %}
+<div class="kpi-grid">
+
+  <!-- Total expenditure with sparkline -->
+  <div class="card kpi kpi-wide kpi-hero">
+    <div class="kpi-head"><h3>Total expenditure</h3><span class="kpi-sub">{{ f.to }}</span></div>
+    <div class="kpi-body">
+      <div>
+        <p class="kpi-value">{{ kpi.total|num }}</p>
+        <p class="kpi-note">
+          {% if kpi.total_change is not none %}
+          <span class="trend">{{ kpi.total_change|pct(1, true) }}</span> from {{ f.to - 1 }}
+          {% endif %}
+        </p>
+      </div>
+      <div id="spark" class="spark"></div>
+    </div>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>Recovery rate</h3>
+      <span class="kpi-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+    <p class="kpi-sub">vs 2019 baseline</p>
+    <p class="kpi-value">{{ kpi.recovery|pct }}</p>
+    <p class="kpi-note">
+      {% if kpi.recovery_status %}<span class="status {{ status_class[kpi.recovery_status] }}">{{ kpi.recovery_status }}</span>
+      {% else %}Pick an end year after 2019{% endif %}
+    </p>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>YoY growth</h3>
+      <span class="kpi-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+    <p class="kpi-sub">{{ f.to - 1 }} to {{ f.to }}</p>
+    <p class="kpi-value {{ 'up' if (kpi.yoy or 0) >= 0 else 'down' }}">{{ kpi.yoy|pct(1, true) }}</p>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>Fully recovered</h3>
+      <span class="kpi-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+    <p class="kpi-sub">categories, as of {{ recovery_year }}</p>
+    <p class="kpi-value">{{ kpi.fully }} <span class="kpi-unit">of {{ kpi.n_cat }}</span></p>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>Slowest to recover</h3>
+      <span class="kpi-icon pink"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v4l2.5 2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+    </div>
+    <p class="kpi-sub">as of {{ recovery_year }}</p>
+    <p class="kpi-value kpi-text">{{ kpi.slowest }}</p>
+    <p class="kpi-note"><span class="dot {{ status_class[kpi.slowest_status] }}"></span>&nbsp; {{ kpi.slowest_rate|pct }} of 2019</p>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>Forecast {{ kpi.next_year }}</h3>
+      <span class="kpi-icon purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0"/><circle cx="18" cy="6" r="1.6" fill="currentColor"/></svg></span>
+    </div>
+    <p class="kpi-sub">{{ kpi.model_label }}</p>
+    <p class="kpi-value">{{ kpi.forecast_next|num }}</p>
+  </div>
+
+  <div class="card kpi">
+    <div class="kpi-head"><h3>Forecast error</h3>
+      <span class="kpi-icon orange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+    </div>
+    <p class="kpi-sub">MAPE on 2023&ndash;2025 test data</p>
+    <p class="kpi-value">{{ kpi.mape|pct }}</p>
+  </div>
+</div>
+
+<div class="chart-row">
+  <section class="card panel">
+    <div class="panel-head">
+      <div><h2>Monthly expenditure</h2><p class="hint">{{ charts.monthly.selected_name }}</p></div>
+    </div>
+    <div id="chart-monthly" class="chart mid"></div>
+    <ul class="chart-legend">
+      <li><span class="swatch sel"></span>{{ charts.monthly.selected_name }}</li>
+      {% if charts.monthly.benchmark %}<li><span class="swatch bench"></span>All categories (average)</li>{% endif %}
+      <li><span class="swatch covid"></span>COVID period (Mar 2020&ndash;Dec 2022)</li>
+    </ul>
+  </section>
+
+  <section class="card panel">
+    <div class="panel-head">
+      <div><h2>Recovery index</h2><p class="hint">Annual, 2019 = 100</p></div>
+    </div>
+    <div id="chart-index" class="chart mid"></div>
+    <ul class="chart-legend">
+      <li><span class="swatch sel"></span>{{ charts.index.selected_name }}</li>
+      {% if charts.index.benchmark %}<li><span class="swatch bench"></span>All categories</li>{% endif %}
+    </ul>
+  </section>
+</div>
+
+<div class="split-row">
+<section class="card panel share-card">
+  <div class="panel-head">
+    <div><h2>Share of expenditure, {{ charts.share.year }}</h2><p class="hint">Each category's part of total inbound tourism spending</p></div>
+  </div>
+  <div id="chart-share" class="chart share-chart"></div>
+  <ul class="share-legend" id="share-legend" aria-label="Share of expenditure by category, {{ charts.share.year }}"></ul>
+  <p class="sub-note">Follows the <strong>To year</strong> filter. Hover a slice for its value.</p>
+</section>
+
+<section class="card panel">
+  <div class="panel-head">
+    <div><h2>Recovery status by category</h2><p class="hint">{{ recovery_year }} expenditure compared with 2019</p></div>
+    {{ export_btn('export_recovery') }}
+  </div>
+  <div class="table-card">
+    <table class="data-table">
+      <thead>
+        <tr><th>No</th><th>Category</th><th class="num">2019</th><th class="num">{{ recovery_year }}</th><th class="num">Recovery rate</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        {% for r in recovery_rows %}
+        <tr class="{{ 'is-selected' if f.category == r.Category }}">
+          <td class="idx">{{ loop.index }}</td>
+          <td>{{ r.Category }}</td>
+          <td class="num">{{ r.Baseline|num }}</td>
+          <td class="num">{{ r.Current|num }}</td>
+          <td class="num">
+            <div class="rate-cell">
+              <span class="rate-bar"><span class="{{ status_class[r.Status] }}" style="width: {{ [[r.Recovery_Rate_pct or 0, 0]|max, 150]|min / 1.5 }}%"></span></span>
+              {{ r.Recovery_Rate_pct|pct }}
+            </div>
+          </td>
+          <td><span class="status {{ status_class[r.Status] }}">{{ r.Status }}</span></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+</div>
+
+<section class="card panel">
+  <div class="panel-head">
+    <div><h2>Year-over-year growth by category</h2><p class="hint">Green = growth, red = decline. Darker means a bigger change.</p></div>
+    {{ export_btn('export_yoy') }}
+  </div>
+  <div class="heat-wrap">
+    <table class="heat">
+      <thead><tr><th></th>{% for y in heat.years %}<th>{{ y }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in heat.rows %}
+        <tr class="{{ 'is-selected' if f.category == row.category }}">
+          <th scope="row">{{ row.category }}</th>
+          {% for c in row.cells %}
+          <td style="background: {{ c.bg }}" data-cat="{{ row.category }}" data-year="{{ heat.years[loop.index0] }}" data-v="{{ c.v if c.v is not none else '' }}">{{ c.v|pct(0, true) }}</td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const C = {{ charts|tojson }};
+  const K = {{ kpi|tojson }};
+  BT.sparkline('spark', K.spark_x, K.spark_y, { onDark: true });
+  BT.compareChart('chart-monthly', C.monthly.x, C.monthly.selected, C.monthly.benchmark,
+                  { covid: true, testSplit: true,
+                    names: { selected: C.monthly.selected_name, benchmark: 'All categories (average)' } });
+  BT.shareDonut('chart-share', 'share-legend', C.share);
+  BT.compareChart('chart-index', C.index.x, C.index.selected, C.index.benchmark,
+                  { covidYears: true, ref100: true, suffix: '',
+                    names: { selected: C.index.selected_name, benchmark: 'All categories' } });
+  // YoY heatmap cells use the same hover card as the charts
+  BT.bindTips('.heat td[data-v]', function (td) {
+    const v = td.dataset.v === '' ? null : parseFloat(td.dataset.v);
+    const y = +td.dataset.year;
+    return BT.card({
+      title: td.dataset.cat,
+      rows: [{ name: (y - 1) + ' → ' + y, value: v === null ? 'No data' : BT.signed(v), strong: true }],
+      foot: 'Year-over-year change in expenditure' + (y >= 2020 && y <= 2022 ? ' · COVID period' : ''),
+    });
+  });
+</script>
+{% endblock %}

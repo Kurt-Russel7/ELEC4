@@ -1,15 +1,24 @@
+import csv
+import io
+import shutil
+from datetime import datetime
+
 import numpy as np
 import pandas as pd
-from flask import Flask, render_template, request
+from flask import Flask, Response, render_template, request
 
 import analysis as A
 
+REQUIRED_COLUMNS = {"Date", "Tourism_Product_Category", "Inbound_Expenditure_Millions_PHP"}
+BACKUP_DIR = A.DATA_FILE.parent / "backups"
+
 # Edit these to match how you describe the data in your paper.
-DATA_SOURCE_NOTE = "Source: Kaggle inbound tourism expenditure dataset (modified), monthly, 2000-2025"
+DATA_SOURCE_NOTE = "Source: Philippine Statistics Authority (PSA), OpenSTAT"
 UNIT_LABEL = "₱ million"
 
 app = Flask(__name__)
 app.config["TEMPLATES_AUTO_RELOAD"] = True   # pick up template edits without restarting the server
+app.config["MAX_CONTENT_LENGTH"] = 20 * 1024 * 1024   # 20 MB cap on uploaded CSVs
 
 print("Training models and preparing results...")
 R = A.build_all()
@@ -90,6 +99,20 @@ def heat_color(v):
     return f"rgba(46, 160, 110, {a:.2f})"
 
 
+def csv_response(rows, columns, filename):
+    """Build a CSV file download from a list of rows."""
+    buf = io.StringIO()
+    writer = csv.writer(buf)
+    writer.writerow(columns)
+    writer.writerows(rows)
+    return Response(buf.getvalue(), mimetype="text/csv",
+                     headers={"Content-Disposition": f'attachment; filename="{filename}"'})
+
+
+def slug(cat):
+    return "all_categories" if cat == "All" else cat.lower().replace(" ", "_").replace("&", "and")
+
+
 # --------------------------------------------------------------------------
 # Page 1 - Overview
 # --------------------------------------------------------------------------
@@ -157,6 +180,19 @@ def overview():
         },
     }
 
+    # Chart C - each category's share of total expenditure in the selected end year
+    yr = R["annual"][R["annual"]["Year"] == y_to].set_index("Category")["Expenditure"]
+    share_vals = [float(yr.get(c, 0)) for c in CATEGORIES]
+    share_total = sum(share_vals)
+    ctx["charts"]["share"] = {
+        "year": int(y_to),
+        "labels": CATEGORIES,
+        "values": share_vals,
+        "pct": [v / share_total * 100 if share_total else 0 for v in share_vals],
+        "total": share_total,
+        "highlight": None if cat == "All" else cat,
+    }
+
     # Recovery table (like "Latest Cases")
     ctx["recovery_rows"] = rec_all.to_dict("records")
     ctx["recovery_year"] = max(y_to, A.BASELINE_YEAR + 1)
@@ -171,6 +207,16 @@ def overview():
                  for c in CATEGORIES],
     }
     return render_template("overview.html", **ctx)
+
+
+@app.route("/export/yoy.csv")
+def export_yoy():
+    f = get_filters()
+    years = [y for y in YEARS if f["from"] < y <= f["to"]]
+    piv = R["annual"].pivot(index="Category", columns="Year", values="YoY_Growth_pct")
+    rows = [[c] + [None if pd.isna(piv.loc[c, y]) else round(float(piv.loc[c, y]), 2) for y in years]
+            for c in CATEGORIES]
+    return csv_response(rows, ["Category"] + [str(y) for y in years], "yoy_growth.csv")
 
 
 # --------------------------------------------------------------------------
@@ -208,6 +254,22 @@ def recovery():
         "index": {"x": yrs, "lines": lines},
     }
     return render_template("recovery.html", **ctx)
+
+
+@app.route("/export/recovery.csv")
+def export_recovery():
+    f = get_filters()
+    post_years = [y for y in YEARS if y >= POST_PANDEMIC_FROM]
+    try:
+        ry = int(request.args.get("ry", ""))
+    except ValueError:
+        ry = None
+    year = ry if ry in post_years else max(f["to"], A.BASELINE_YEAR + 1)
+    rec = A.recovery_table(R["annual"], year)
+    rows = [[r.Category, round(r.Baseline, 2), round(r.Current, 2), round(r.Recovery_Rate_pct, 2), r.Status]
+            for r in rec.itertuples()]
+    cols = ["Category", f"Baseline_{A.BASELINE_YEAR}", f"Current_{year}", "Recovery_Rate_pct", "Status"]
+    return csv_response(rows, cols, f"recovery_{year}.csv")
 
 
 # --------------------------------------------------------------------------
@@ -248,6 +310,38 @@ def forecast():
     return render_template("forecast.html", **ctx)
 
 
+@app.route("/export/forecast-annual.csv")
+def export_forecast_annual():
+    f = get_filters()
+    cat = f["category"]
+    cats = CATEGORIES if cat == "All" else [cat]
+    fut = R["future"]
+    parts = [fut[(fut["Category"] == c) & (fut["Model"] == model_for(c, f["model"]))]
+             .set_index("Date")[["Forecast", "Lower_95", "Upper_95"]] for c in cats]
+    fc = sum(parts[1:], parts[0])
+    annual_fc = fc.groupby(fc.index.year).sum()
+    rows = [[int(y), round(r["Forecast"], 2), round(r["Lower_95"], 2), round(r["Upper_95"], 2)]
+            for y, r in annual_fc.iterrows()]
+    return csv_response(rows, ["Year", "Forecast", "Lower_95", "Upper_95"],
+                         f"forecast_annual_{slug(cat)}.csv")
+
+
+@app.route("/export/model-comparison.csv")
+def export_model_comparison():
+    f = get_filters()
+    cat = f["category"]
+    cats = CATEGORIES if cat == "All" else [cat]
+    fut = R["future"]
+    years = sorted(int(y) for y in fut["Date"].dt.year.unique())
+    rows = []
+    for m in A.MODEL_NAMES:
+        tot = sum(fut[(fut["Category"] == c) & (fut["Model"] == m)]
+                  .groupby(fut["Date"].dt.year)["Forecast"].sum() for c in cats)
+        rows.append([m] + [round(float(v), 2) for v in tot.values])
+    return csv_response(rows, ["Model"] + [str(y) for y in years],
+                         f"model_comparison_{slug(cat)}.csv")
+
+
 # --------------------------------------------------------------------------
 # Page 4 - Model evaluation
 # --------------------------------------------------------------------------
@@ -258,12 +352,15 @@ def evaluation():
     met = R["metrics"]
     best = R["best"]
 
-    avg = met.groupby("Model")[["MAE", "RMSE", "MAPE"]].mean()
+    # Cards follow the category filter: average of all categories, or the selected one's own scores
+    view = met if f["category"] == "All" else met[met["Category"] == f["category"]]
+    best_view = best if f["category"] == "All" else best[best["Category"] == f["category"]]
+    avg = view.groupby("Model")[["MAE", "RMSE", "MAPE"]].mean()
     ctx["avg"] = [{"model": m, **avg.loc[m].to_dict(),
-                   "wins": int((best["Model"] == m).sum())} for m in A.MODEL_NAMES]
+                   "wins": int((best_view["Model"] == m).sum())} for m in A.MODEL_NAMES]
+    ctx["n_cat"] = len(CATEGORIES)
 
     best_pairs = set(zip(best["Category"], best["Model"]))
-    view = met if f["category"] == "All" else met[met["Category"] == f["category"]]
     ctx["rows"] = [{**r, "best": (r["Category"], r["Model"]) in best_pairs}
                    for r in view.to_dict("records")]
 
@@ -279,6 +376,94 @@ def evaluation():
                               else f["category"]}}
     ctx["split"] = {"train": "Jan 2000 - Dec 2022", "test": "Jan 2023 - Dec 2025"}
     return render_template("evaluation.html", **ctx)
+
+
+@app.route("/export/metrics.csv")
+def export_metrics():
+    f = get_filters()
+    cat = f["category"]
+    met = R["metrics"] if cat == "All" else R["metrics"][R["metrics"]["Category"] == cat]
+    rows = [[r.Category, r.Model, round(r.MAE, 2), round(r.RMSE, 2), round(r.MAPE, 2)]
+            for r in met.itertuples()]
+    return csv_response(rows, ["Category", "Model", "MAE", "RMSE", "MAPE"],
+                         f"model_accuracy_{slug(cat)}.csv")
+
+
+# --------------------------------------------------------------------------
+# Page 5 - Data upload / refresh
+# --------------------------------------------------------------------------
+@app.route("/data", methods=["GET", "POST"])
+def data_page():
+    global R, CATEGORIES, YEARS
+    message = error = None
+
+    if request.method == "POST":
+        upload = request.files.get("file")
+        if not upload or upload.filename == "":
+            error = "Choose a CSV file first."
+        elif not upload.filename.lower().endswith(".csv"):
+            error = "Please upload a .csv file."
+        else:
+            raw = upload.read()
+            try:
+                df = pd.read_csv(io.BytesIO(raw))
+            except Exception as exc:
+                error = f"Could not read that file as CSV: {exc}"
+                df = None
+
+            if df is not None:
+                missing = REQUIRED_COLUMNS - set(df.columns)
+                if missing:
+                    error = f"Missing required column(s): {', '.join(sorted(missing))}."
+                elif df.empty:
+                    error = "That file has no data rows."
+                else:
+                    try:
+                        pd.to_datetime(df["Date"])
+                        pd.to_numeric(df["Inbound_Expenditure_Millions_PHP"])
+                    except Exception as exc:
+                        error = f"Column values look wrong: {exc}"
+                        df = None
+
+            if df is not None and error is None:
+                names = df["Tourism_Product_Category"].astype(str).str.strip()
+                mapped = set(names.map(A.SHORT_NAMES).fillna(names))
+                known = set(A.SARIMA_ORDERS)
+                unknown = mapped - known
+                if unknown:
+                    error = (f"Unrecognised tourism category/categories: {', '.join(sorted(unknown))}. "
+                              f"Expected: {', '.join(sorted(known))}.")
+
+            if df is not None and error is None:
+                BACKUP_DIR.mkdir(exist_ok=True)
+                stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+                backup_path = BACKUP_DIR / f"{stamp}_{A.DATA_FILE.name}"
+                had_existing = A.DATA_FILE.exists()
+                if had_existing:
+                    shutil.copy(A.DATA_FILE, backup_path)
+                A.DATA_FILE.write_bytes(raw)
+                try:
+                    new_R = A.build_all()
+                except Exception as exc:
+                    if had_existing:
+                        shutil.copy(backup_path, A.DATA_FILE)
+                    error = f"Data was rejected: the models could not be trained on it ({exc})."
+                else:
+                    R = new_R
+                    CATEGORIES = sorted(R["wide"].columns)
+                    YEARS = sorted(int(y) for y in R["annual"]["Year"].unique())
+                    message = (f"Loaded {len(df):,} rows across {len(CATEGORIES)} categories. "
+                               f"Models retrained on the new data.")
+
+    f = get_filters()
+    ctx = base_context(f, "data")
+    ctx["message"] = message
+    ctx["error"] = error
+    ctx["data_file_name"] = A.DATA_FILE.name
+    ctx["row_count"] = len(R["df"])
+    ctx["date_min"] = R["df"]["Date"].min().strftime("%b %Y")
+    ctx["date_max"] = R["df"]["Date"].max().strftime("%b %Y")
+    return render_template("data.html", **ctx)
 
 
 # --------------------------------------------------------------------------

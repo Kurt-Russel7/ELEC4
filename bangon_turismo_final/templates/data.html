@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+{% block title %}Data{% endblock %}
+{% block heading %}Dataset{% endblock %}
+{% block subtitle %}The dataset behind this dashboard, and how to replace it with a new file.{% endblock %}
+
+{% block content %}
+{% if message %}
+<div class="notice notice-ok" role="status">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+  <div><strong>Dataset updated.</strong> {{ message }}</div>
+</div>
+{% endif %}
+{% if error %}
+<div class="notice notice-error" role="alert">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
+  <div><strong>Upload rejected.</strong> {{ error }}</div>
+</div>
+{% endif %}
+
+<section class="card panel">
+  <div class="panel-head">
+    <div><h2>Current dataset</h2><p class="hint">The file the dashboard and all models are currently using</p></div>
+  </div>
+  <dl class="ds-grid">
+    <div class="ds-item ds-file">
+      <dt>File name</dt>
+      <dd>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+        <span>{{ data_file_name }}</span>
+      </dd>
+    </div>
+    <div class="ds-item"><dt>Rows</dt><dd>{{ row_count|num }}</dd></div>
+    <div class="ds-item"><dt>Date range</dt><dd>{{ date_min }} &ndash; {{ date_max }}</dd></div>
+    <div class="ds-item"><dt>Categories</dt><dd>{{ categories|length }}</dd></div>
+  </dl>
+</section>
+
+<section class="card panel">
+  <div class="panel-head">
+    <div><h2>Replace dataset</h2><p class="hint">Upload a new CSV file to replace the current data and retrain all forecasting models</p></div>
+  </div>
+
+  <form method="post" enctype="multipart/form-data" class="upload" id="upload-form">
+    <div class="upload-grid">
+
+      <div>
+        <label class="dropzone" id="dropzone" for="file-input">
+          <input type="file" name="file" id="file-input" accept=".csv,text/csv" required>
+          <span class="dz-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4 4 0 0 1-.5 7.97"/><path d="M12 12v8M8.8 15.2L12 12l3.2 3.2"/></svg>
+          </span>
+          <span class="dz-title">Drag and drop your CSV file here</span>
+          <span class="dz-or">or</span>
+          <span class="btn btn-outline">Browse files</span>
+          <span class="dz-hint">Accepted format: .csv</span>
+        </label>
+
+        <div class="file-card" id="file-card" hidden>
+          <span class="file-icon">CSV</span>
+          <div class="file-meta">
+            <span class="file-name" id="file-name"></span>
+            <span class="file-size" id="file-size"></span>
+          </div>
+          <button type="button" class="file-remove" id="file-remove" aria-label="Remove selected file">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <p class="upload-error" id="upload-error" role="alert" hidden></p>
+      </div>
+
+      <div class="requirements">
+        <h3>File requirements</h3>
+        <ol class="req-list">
+          <li>
+            <span class="req-num">1</span>
+            <div><strong>Format</strong><p>Comma-separated values (.csv) with a header row.</p></div>
+          </li>
+          <li>
+            <span class="req-num">2</span>
+            <div><strong>Required columns</strong>
+              <table class="req-table">
+                <tr><td><code>Date</code></td><td>First day of the month, e.g. 2025-01-01</td></tr>
+                <tr><td><code>Tourism_Product_Category</code></td><td>Category name</td></tr>
+                <tr><td><code>Inbound_Expenditure_Millions_PHP</code></td><td>Numeric value, in &#8369; million</td></tr>
+              </table>
+            </div>
+          </li>
+          <li>
+            <span class="req-num">3</span>
+            <div><strong>Categories</strong><p>The same {{ categories|length }} tourism product categories used today:</p>
+              <div class="req-cats">{% for c in categories %}<span>{{ c }}</span>{% endfor %}</div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="upload-foot">
+      <p class="upload-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>The current file is backed up to <code>data/backups/</code> before it is replaced, and restored
+        automatically if the new data cannot be used. Retraining takes about 10&ndash;20 seconds.</span>
+      </p>
+      <div class="upload-actions">
+        <button type="reset" class="btn btn-ghost" id="upload-reset">Cancel</button>
+        <button type="submit" class="btn" id="upload-submit" disabled>
+          <span class="spinner" aria-hidden="true"></span>
+          <span class="btn-label">Upload and retrain</span>
+        </button>
+      </div>
+    </div>
+  </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  (function () {
+    var form = document.getElementById('upload-form');
+    var input = document.getElementById('file-input');
+    var zone = document.getElementById('dropzone');
+    var card = document.getElementById('file-card');
+    var err = document.getElementById('upload-error');
+    var submit = document.getElementById('upload-submit');
+
+    function size(b) {
+      if (b < 1024) return b + ' B';
+      if (b < 1048576) return (b / 1024).toFixed(1) + ' KB';
+      return (b / 1048576).toFixed(2) + ' MB';
+    }
+    function showError(msg) { err.textContent = msg; err.hidden = !msg; }
+    function refresh() {
+      var f = input.files && input.files[0];
+      if (f && !/\.csv$/i.test(f.name)) {
+        showError('"' + f.name + '" is not a CSV file. Please choose a .csv file.');
+        input.value = ''; f = null;
+      } else { showError(''); }
+      card.hidden = !f; zone.hidden = !!f; submit.disabled = !f;
+      if (f) {
+        document.getElementById('file-name').textContent = f.name;
+        document.getElementById('file-size').textContent = size(f.size) + ' · ready to upload';
+      }
+    }
+    input.addEventListener('change', refresh);
+    document.getElementById('file-remove').addEventListener('click', function () { input.value = ''; refresh(); });
+    form.addEventListener('reset', function () { setTimeout(refresh, 0); });
+
+    ['dragenter', 'dragover'].forEach(function (t) {
+      zone.addEventListener(t, function (e) { e.preventDefault(); zone.classList.add('is-over'); });
+    });
+    ['dragleave', 'drop'].forEach(function (t) {
+      zone.addEventListener(t, function (e) { e.preventDefault(); zone.classList.remove('is-over'); });
+    });
+    zone.addEventListener('drop', function (e) {
+      if (e.dataTransfer && e.dataTransfer.files.length) { input.files = e.dataTransfer.files; refresh(); }
+    });
+
+    form.addEventListener('submit', function () {
+      submit.disabled = true; submit.classList.add('is-loading');
+      submit.querySelector('.btn-label').textContent = 'Uploading and retraining…';
+      document.getElementById('upload-reset').disabled = true;
+    });
+  })();
+</script>
+{% endblock %}

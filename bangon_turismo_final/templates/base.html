@@ -6,7 +6,8 @@
   <title>{% block title %}Bangon Turismo{% endblock %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 </head>
@@ -14,29 +15,38 @@
 
 <header class="topbar">
   <div class="brand">
-    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M3 20 L9 9 L13 15 L16 11 L21 20 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-      <circle cx="17" cy="5.5" r="2" fill="currentColor"/>
-    </svg>
+    <span class="brand-logo"><img src="{{ url_for('static', filename='img/logo.png') }}" alt=""></span>
     <span>Bangon Turismo</span>
   </div>
-  {% set qs = '?category=' ~ f.category|urlencode ~ '&model=' ~ f.model|urlencode ~ '&from=' ~ f.from ~ '&to=' ~ f.to %}
   <nav class="tabs">
-    <a href="{{ url_for('overview') }}{{ qs }}" class="{{ 'active' if page == 'overview' }}">Overview</a>
-    <a href="{{ url_for('recovery') }}{{ qs }}" class="{{ 'active' if page == 'recovery' }}">Recovery &amp; comparison</a>
-    <a href="{{ url_for('forecast') }}{{ qs }}" class="{{ 'active' if page == 'forecast' }}">Forecast</a>
-    <a href="{{ url_for('evaluation') }}{{ qs }}" class="{{ 'active' if page == 'evaluation' }}">Model evaluation</a>
+    <a href="{{ url_for('overview') }}" class="{{ 'active' if page == 'overview' }}">Overview</a>
+    <a href="{{ url_for('recovery') }}" class="{{ 'active' if page == 'recovery' }}">Recovery &amp; comparison</a>
+    <a href="{{ url_for('forecast') }}" class="{{ 'active' if page == 'forecast' }}">Forecast</a>
+    <a href="{{ url_for('evaluation') }}" class="{{ 'active' if page == 'evaluation' }}">Model evaluation</a>
+    <a href="{{ url_for('data_page') }}" class="{{ 'active' if page == 'data' }}">Data</a>
   </nav>
   <div class="topbar-right">Data through Dec 2025 <span class="live-dot"></span></div>
 </header>
 
-<div class="page-head">
-  <div>
-    <h1>{% block heading %}{% endblock %}</h1>
-    <p class="period">Reporting period: {{ f.from }}&ndash;{{ f.to }}{% if f.category != 'All' %} &middot; {{ f.category }}{% endif %}</p>
-  </div>
-  <p class="baseline-note">Baseline year: 2019 (pre-pandemic)</p>
-</div>
+{% set page_names = {'overview': 'Overview', 'recovery': 'Recovery & comparison', 'forecast': 'Forecast', 'evaluation': 'Model evaluation', 'data': 'Data'} %}
+{% set page_icons = {
+  'overview': '<rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/>',
+  'recovery': '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/>',
+  'forecast': '<path d="M3 20h18"/><path d="M5 16l4-5 3 3 4-6"/><path d="M16 8h3v3" /><path d="M19 8l-3 4" stroke-dasharray="2 2"/>',
+  'evaluation': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>',
+  'data': '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>'
+} %}
+
+{# Page-level filters: each page has only the filters it uses, and they apply to that page only.
+   Tabs link without a query string, so another page always opens with its own defaults. #}
+{% set page_filters = {
+  'overview': ['category', 'model', 'from', 'to'],
+  'recovery': ['category', 'from', 'to'],
+  'forecast': ['category', 'model', 'from'],
+  'evaluation': ['category'],
+  'data': []
+} %}
+{% set shown = page_filters.get(page, []) %}
 
 {% macro dd(name, label, icon, value, options) %}
 <div class="field">
@@ -59,10 +69,10 @@
 
 {% set params = [('category', f.category), ('model', f.model), ('from', f.from), ('to', f.to)] %}
 {% set active = [] %}
-{% if f.category != 'All' %}{% set _ = active.append(('category', 'Category', f.category, 'c-cat')) %}{% endif %}
-{% if f.model != 'Best' %}{% set _ = active.append(('model', 'Model', f.model, 'c-model')) %}{% endif %}
-{% if f.from != years[0] %}{% set _ = active.append(('from', 'From', f.from, 'c-from')) %}{% endif %}
-{% if f.to != years[-1] %}{% set _ = active.append(('to', 'To', f.to, 'c-to')) %}{% endif %}
+{% if 'category' in shown and f.category != 'All' %}{% set _ = active.append(('category', 'Category', f.category, 'c-cat')) %}{% endif %}
+{% if 'model' in shown and f.model != 'Best' %}{% set _ = active.append(('model', 'Model', f.model, 'c-model')) %}{% endif %}
+{% if 'from' in shown and f.from != years[0] %}{% set _ = active.append(('from', 'From', f.from, 'c-from')) %}{% endif %}
+{% if 'to' in shown and f.to != years[-1] %}{% set _ = active.append(('to', 'To', f.to, 'c-to')) %}{% endif %}
 
 {% set cat_opts = [('All', 'All Categories')] %}
 {% for c in categories %}{% set _ = cat_opts.append((c, c)) %}{% endfor %}
@@ -76,39 +86,59 @@
 {% set ico_trend %}<path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>{% endset %}
 {% set ico_cal %}<rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>{% endset %}
 
-<div class="layout">
-  <section class="card filters">
-    <form method="get" id="filter-form">
-      {% if ry %}<input type="hidden" name="ry" value="{{ ry }}">{% endif %}
-      <div class="filter-fields">
-        {{ dd('category', 'Category', ico_cat, f.category, cat_opts) }}
-        {{ dd('model', 'Forecast model', ico_trend, f.model, model_opts) }}
-        {{ dd('from', 'From year', ico_cal, f.from, from_opts) }}
-        {{ dd('to', 'To year', ico_cal, f.to, to_opts) }}
-      </div>
+<section class="page-head">
+  <div class="page-head-bg" aria-hidden="true">
+    <svg class="page-head-waves" viewBox="0 0 600 160" preserveAspectRatio="none">
+      <path d="M0 110 C 100 80, 200 140, 300 110 S 500 80, 600 105 L600 160 L0 160 Z" fill="rgba(34, 180, 214, 0.08)"/>
+      <path d="M0 130 C 120 105, 220 155, 330 128 S 520 110, 600 128 L600 160 L0 160 Z" fill="rgba(59, 91, 219, 0.07)"/>
+    </svg>
+  </div>
 
-      <div class="filter-foot">
-        <div class="chips">
-          {% for key, lab, val, cls in active %}
-          {% set keep = [] %}
-          {% for k2, pv in params %}{% if k2 != key %}{% set _ = keep.append(k2 ~ '=' ~ (pv|string|urlencode)) %}{% endif %}{% endfor %}
-          <span class="chip {{ cls }}">{{ lab }} : <strong>{{ val }}</strong>
-            <a class="chip-x" href="{{ request.path }}{{ '?' ~ keep|join('&') if keep }}" aria-label="Remove {{ lab }} filter">&times;</a>
-          </span>
-          {% endfor %}
-        </div>
-        <div class="foot-row">
-          {% if active %}<a class="clear" href="{{ request.path }}">Clear All</a>{% else %}<span></span>{% endif %}
-          <span class="filter-hint">Values in {{ unit }}</span>
-        </div>
+  <div class="page-head-top">
+    <div class="page-head-main">
+      <span class="page-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{{ page_icons[page]|safe }}</svg></span>
+      <div>
+        <p class="eyebrow">Bangon Turismo <span>/</span> {{ page_names[page] }}</p>
+        <h1>{% block heading %}{% endblock %}</h1>
+        <p class="page-sub">{% block subtitle %}{% endblock %}</p>
       </div>
-    </form>
-  </section>
+    </div>
+    <div class="page-tags">
+      <span class="tag"><span class="tag-dot"></span>Baseline <strong>2019</strong></span>
+      <span class="tag">Values in <strong>{{ unit }}</strong></span>
+    </div>
+  </div>
 
-  <main class="content">
-    {% block content %}{% endblock %}
-  </main>
-</div>
+  {% if shown %}
+  <form method="get" id="filter-form" class="filter-bar">
+    {% if ry %}<input type="hidden" name="ry" value="{{ ry }}">{% endif %}
+    <div class="filter-fields">
+      {% if 'category' in shown %}{{ dd('category', 'Category', ico_cat, f.category, cat_opts) }}{% endif %}
+      {% if 'model' in shown %}{{ dd('model', 'Forecast model', ico_trend, f.model, model_opts) }}{% endif %}
+      {% if 'from' in shown %}{{ dd('from', 'History from' if page == 'forecast' else 'From year', ico_cal, f.from, from_opts) }}{% endif %}
+      {% if 'to' in shown %}{{ dd('to', 'To year', ico_cal, f.to, to_opts) }}{% endif %}
+    </div>
+    {% if active %}
+    <div class="filter-active">
+      <div class="chips">
+        {% for key, lab, val, cls in active %}
+        {% set keep = [] %}
+        {% for k2, pv in params %}{% if k2 != key and k2 in shown %}{% set _ = keep.append(k2 ~ '=' ~ (pv|string|urlencode)) %}{% endif %}{% endfor %}
+        <span class="chip {{ cls }}">{{ lab }}: <strong>{{ val }}</strong>
+          <a class="chip-x" href="{{ request.path }}{{ '?' ~ keep|join('&') if keep }}" aria-label="Remove {{ lab }} filter">&times;</a>
+        </span>
+        {% endfor %}
+      </div>
+      <a class="clear" href="{{ request.path }}">Clear all</a>
+    </div>
+    {% endif %}
+  </form>
+  {% endif %}
+</section>
+
+<main class="content">
+  {% block content %}{% endblock %}
+</main>
 
 <footer class="footer">{{ source_note }}. Train: Jan 2000&ndash;Dec 2022 &middot; Test: Jan 2023&ndash;Dec 2025.</footer>
 

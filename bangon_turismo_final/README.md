@@ -3,6 +3,12 @@
 Flask web dashboard for analyzing and forecasting Philippine inbound tourism
 expenditure by tourism product category.
 
+## Data source
+
+Philippine Statistics Authority (PSA), OpenSTAT: inbound tourism expenditure by tourism
+product category, 2000-2025, in millions of pesos (seven categories). The source line shown
+in the dashboard footer is set by `DATA_SOURCE_NOTE` at the top of `app.py`.
+
 ## How to run
 
 1. Install Python 3.10 or newer.
@@ -21,31 +27,37 @@ The charts load Plotly.js from the internet, so you need a connection the first 
 
 ## Folder structure
 
-    bangon_turismo/
+    bangon_turismo1/
     ├── app.py              Flask routes: prepares data for each page
     ├── analysis.py         Data cleaning, YoY growth, recovery rates, models, metrics
     ├── requirements.txt
-    ├── scripts/            vary_categories.py: how the dataset was modified (already applied)
     ├── data/               The dataset (CSV)
     ├── templates/          HTML pages (Jinja2)
-    │   ├── base.html       Shared top bar, filter sidebar, footer
+    │   ├── base.html       Shared top bar, page header with the filters, footer
     │   ├── overview.html
     │   ├── recovery.html
     │   ├── forecast.html
-    │   └── evaluation.html
+    │   ├── evaluation.html
+    │   └── data.html
     └── static/
         ├── css/style.css   All styling
-        └── js/charts.js    All charts (Plotly.js)
+        ├── js/charts.js    All charts (Plotly.js)
+        └── img/            Logo and browser-tab icon
 
 ## Pages and proposal features
 
 | Page | Features from the proposal |
 |---|---|
-| Overview | Trend visualization (COVID period highlighted), growth rate insights (YoY heatmap), recovery status |
+| Overview | Trend visualization (COVID period highlighted), share of expenditure by category (donut), growth rate insights (YoY heatmap), recovery status |
 | Recovery & comparison | Recovery status, category comparison |
 | Forecast | Forecast panel with 95% prediction interval |
 | Model evaluation | MAE, RMSE, MAPE on the 2023-2025 test set |
 | Data | Upload a replacement CSV and retrain the models without touching the terminal |
+
+Each page shows only the filters it uses, in the page header: Overview has category, forecast
+model and year range; Recovery has category and year range; Forecast has category, model and
+history start; Model evaluation has category. Filters are page-level: they apply only to the
+page they are on, and every tab opens with its own defaults.
 
 Every data table has an **Export CSV** link next to its heading that downloads exactly what's
 on screen (same filters, same year/category selection). The forecast and test-period charts also
@@ -69,14 +81,9 @@ This prints the accuracy table and saves CSV results to an `outputs/` folder.
 
 ## Notes for the paper
 
-- The dataset is modified so the seven categories behave differently (see `scripts/vary_categories.py`):
-  each category has its own seasonality strength, its own 2020-2025 pandemic drop and recovery path,
-  its own amount of autocorrelated month-to-month noise (2-5.5%), and a few random typhoon months
-  (Jul-Nov, before 2020) for travel-related categories. State in the paper that these category
-  differences are simulated.
-- The SARIMA orders in `SARIMA_ORDERS` were chosen with `auto.arima()` on the dataset before this
-  modification. Re-run `auto.arima()` in R on the current dataset and update `SARIMA_ORDERS`.
-
+- Source: Philippine Statistics Authority (PSA), OpenSTAT.
+- Monthly values were derived from the annual totals, so they will not match a monthly table on
+  OpenSTAT; describe this step in the methodology section.
 - Train: Jan 2000 - Dec 2022. Test: Jan 2023 - Dec 2025. Forecast: Jan 2026 - Dec 2028.
 - Every model includes a COVID dummy (Mar 2020 - Dec 2022) and monthly seasonality.
 - SARIMA orders were chosen with `auto.arima()` in R and reused in Python (see `SARIMA_ORDERS` in analysis.py).

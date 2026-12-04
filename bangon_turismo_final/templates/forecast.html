@@ -2,6 +2,7 @@
 {% from "_macros.html" import export_btn %}
 {% block title %}Forecast{% endblock %}
 {% block heading %}Expenditure Forecast, 2026&ndash;2028{% endblock %}
+{% block subtitle %}Projected monthly expenditure for 2026&ndash;2028, with 95% prediction intervals.{% endblock %}
 
 {% block content %}
 <section class="card panel">
@@ -18,9 +19,9 @@
 </section>
 
 <div class="two-col">
-  <section>
-    <div class="section-title"><h2>Annual forecast</h2>{{ export_btn('export_forecast_annual') }}</div>
-    <div class="card table-card">
+  <section class="card panel">
+    <div class="panel-head"><h2>Annual forecast</h2>{{ export_btn('export_forecast_annual') }}</div>
+    <div class="table-card">
       <table class="data-table">
         <thead><tr><th>Year</th><th class="num">Forecast</th><th class="num">Lower 95%</th><th class="num">Upper 95%</th></tr></thead>
         <tbody>
@@ -34,9 +35,9 @@
     <p class="sub-note">Annual bounds are the sum of monthly bounds, so treat them as approximate.</p>
   </section>
 
-  <section>
-    <div class="section-title"><h2>How the three models compare</h2>{{ export_btn('export_model_comparison') }}</div>
-    <div class="card table-card">
+  <section class="card panel">
+    <div class="panel-head"><h2>How the three models compare</h2>{{ export_btn('export_model_comparison') }}</div>
+    <div class="table-card">
       <table class="data-table">
         <thead><tr><th>Model</th>{% for y in model_comp.years %}<th class="num">{{ y }}</th>{% endfor %}</tr></thead>
         <tbody>

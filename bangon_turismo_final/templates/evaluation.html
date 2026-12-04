@@ -1,21 +1,29 @@
 {% extends "base.html" %}
+{% from "_macros.html" import export_btn %}
 {% block title %}Model evaluation{% endblock %}
 {% block heading %}Model Evaluation{% endblock %}
+{% block subtitle %}How accurately each model predicted the 2023&ndash;2025 test period.{% endblock %}
 
 {% block content %}
 <p class="lead">Each model was trained on {{ split.train }} and tested against the actual values for {{ split.test }}. Lower is better for every metric.</p>
 
 <div class="kpi-grid three">
+  {% set top_wins = avg|map(attribute='wins')|max %}
   {% for a in avg %}
-  <div class="card kpi">
-    <div class="kpi-head"><h3>{{ a.model }}</h3></div>
-    <p class="kpi-sub">average of 7 categories</p>
+  {% set is_top = a.wins == top_wins and a.wins > 0 %}
+  <div class="card kpi{{ ' is-top' if is_top }}">
+    <div class="kpi-head"><h3>{{ a.model }}</h3>{% if is_top %}<span class="badge">{{ 'Top model' if f.category == 'All' else 'Best fit' }}</span>{% endif %}</div>
+    <p class="kpi-sub">{% if f.category == 'All' %}average of {{ n_cat }} categories{% else %}{{ f.category }}{% endif %}</p>
     <dl class="metric-list">
       <div><dt>MAE</dt><dd>{{ a.MAE|num }}</dd></div>
       <div><dt>RMSE</dt><dd>{{ a.RMSE|num }}</dd></div>
       <div><dt>MAPE</dt><dd>{{ a.MAPE|pct(2) }}</dd></div>
     </dl>
-    <p class="kpi-note">Best for <strong>{{ a.wins }}</strong> of 7 categories</p>
+    <p class="kpi-note">
+      {% if f.category == 'All' %}Best for <strong>{{ a.wins }}</strong> of {{ n_cat }} categories
+      {% elif a.wins %}<strong>Lowest RMSE</strong> for this category
+      {% else %}Not the best model for this category{% endif %}
+    </p>
   </div>
   {% endfor %}
 </div>
@@ -25,11 +33,12 @@
   <div id="chart-test" class="chart xtall"></div>
 </section>
 
-<div class="section-title">
-  <h2>Accuracy by category</h2>
-  <span class="hint"><span class="mark">&#9654;</span> Best model for the category (lowest RMSE)</span>
+<section class="card panel">
+<div class="panel-head">
+  <div><h2>Accuracy by category</h2><p class="hint"><span class="mark">&#9654;</span> Best model for the category (lowest RMSE)</p></div>
+  {{ export_btn('export_metrics') }}
 </div>
-<div class="card table-card">
+<div class="table-card">
   <table class="data-table">
     <thead><tr><th>Category</th><th>Model</th><th class="num">MAE</th><th class="num">RMSE</th><th class="num">MAPE</th></tr></thead>
     <tbody>
@@ -45,6 +54,7 @@
     </tbody>
   </table>
 </div>
+</section>
 {% endblock %}
 
 {% block scripts %}
