@@ -1,0 +1,6 @@
+{% macro export_btn(endpoint, label='Export CSV') %}
+<a class="export-link" href="{{ url_for(endpoint) }}?{{ request.query_string.decode() }}">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  {{ label }}
+</a>
+{% endmacro %}
